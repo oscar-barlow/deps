@@ -111,6 +111,11 @@ preflight:
 .PHONY: install
 install: apt-install flatpak-install ai-install tailscale-install meetily-install
 
+.PHONY: refresh
+refresh:
+	$(MAKE) install upgrade flatpak-update meetily-update
+	$(MAKE) meetily-install manifest
+
 .PHONY: apt-install
 apt-install: preflight repos
 	@$(helpers)
@@ -301,13 +306,54 @@ tailscale-install: apt-install
 	tailscale version
 	printf 'To join your tailnet, run: sudo tailscale up\n'
 
+define meetily_package
+find_meetily_package() {
+    local minimum=$$1 exact=$$2 candidate version architecture
+    package=
+    package_version=
+    architecture=$$(dpkg --print-architecture)
+    shopt -s nullglob
+    for candidate in "$(MEETILY_DIR)"/target/release/bundle/deb/*.deb; do
+        [[ $$(dpkg-deb -f "$$candidate" Package 2>/dev/null) == meetily ]] || continue
+        [[ $$(dpkg-deb -f "$$candidate" Architecture 2>/dev/null) == "$$architecture" ]] || continue
+        version=$$(dpkg-deb -f "$$candidate" Version 2>/dev/null) || continue
+        dpkg --validate-version "$$version" 2>/dev/null || continue
+        if [[ $$exact == yes ]]; then
+            dpkg --compare-versions "$$version" eq "$$minimum" || continue
+        else
+            dpkg --compare-versions "$$version" ge "$$minimum" || continue
+        fi
+        if [[ -z $$package ]] || dpkg --compare-versions "$$version" gt "$$package_version"; then
+            package=$$candidate
+            package_version=$$version
+        fi
+    done
+}
+endef
+
+.PHONY: meetily-update
+meetily-update:
+	@$(meetily_package)
+	tag=$$(curl -fsSL --max-time 30 "$(MEETILY_RELEASE_API)" | python3 -c 'import json, sys; print(json.load(sys.stdin)["tag_name"])')
+	[[ $$tag =~ ^v[0-9]+\.[0-9]+\.[0-9]+$$ ]] || { printf 'Unexpected Meetily release tag: %s\n' "$$tag" >&2; exit 1; }
+	version=$${tag#v}
+	find_meetily_package "$$version" no
+	if [[ -n $$package && "$(MEETILY_FORCE)" != 1 ]]; then
+	    printf 'Meetily package %s already covers upstream %s.\n' "$$package_version" "$$version"
+	    exit 0
+	fi
+	refs=$$(git ls-remote --exit-code "$(MEETILY_URL)" "refs/tags/$$tag" "refs/tags/$$tag^{}")
+	revision=$$(awk '$$2 ~ /\^\{\}$$/ { peeled=$$1; next } { tag=$$1 } END { print (peeled ? peeled : tag) }' <<< "$$refs")
+	[[ $$revision =~ ^[0-9a-f]{40}$$ ]] || { printf 'Could not resolve Meetily tag %s.\n' "$$tag" >&2; exit 1; }
+	$(MAKE) meetily-build MEETILY_VERSION="$$version" MEETILY_REVISION="$$revision"
+
 .PHONY: meetily-build
 meetily-build:
 	@$(helpers)
-	shopt -s nullglob
-	packages=("$(MEETILY_DIR)"/target/release/bundle/deb/*.deb)
-	if [[ "$(MEETILY_FORCE)" != 1 && $${#packages[@]} -eq 1 ]]; then
-	    printf 'Reusing Meetily package: %s\n' "$${packages[0]}"
+	$(meetily_package)
+	find_meetily_package "$(MEETILY_VERSION)" yes
+	if [[ "$(MEETILY_FORCE)" != 1 && -n $$package ]]; then
+	    printf 'Reusing Meetily package: %s\n' "$$package"
 	    exit 0
 	fi
 	$(MAKE) apt-install
@@ -318,7 +364,7 @@ meetily-build:
 	install -d "$(MEETILY_TOOLS)"
 	npm install --prefix "$(MEETILY_TOOLS)" --no-save --package-lock=false pnpm@$(MEETILY_PNPM_VERSION)
 	export PATH="$(MEETILY_TOOLS)/node_modules/.bin:$$PATH"
-	cd "$(MEETILY_DIR)/frontend"
+	pushd "$(MEETILY_DIR)/frontend" >/dev/null
 	pnpm install --frozen-lockfile
 	features=()
 	if [[ "$(MEETILY_GPU)" != cpu ]]; then features=(--features "$(MEETILY_GPU)"); fi
@@ -327,21 +373,30 @@ meetily-build:
 	install -d src-tauri/binaries
 	install -m 0755 "../target/release/llama-helper" "src-tauri/binaries/llama-helper-$$triple"
 	pnpm exec tauri build --bundles deb --config '{"bundle":{"createUpdaterArtifacts":false}}' -- --locked "$${features[@]}"
+	popd >/dev/null
+	find_meetily_package "$(MEETILY_VERSION)" yes
+	[[ -n $$package ]] || { printf 'Build did not produce a Meetily %s package for this architecture.\n' "$(MEETILY_VERSION)" >&2; exit 1; }
 
 .PHONY: meetily-install
 meetily-install:
-	@if [[ "$(MEETILY_FORCE)" != 1 && "$$(dpkg-query -W -f='$${Status}' meetily 2>/dev/null || true)" == 'install ok installed' ]]; then
-	    printf 'Meetily is already installed.\n'
+	@$(meetily_package)
+	find_meetily_package "$(MEETILY_VERSION)" no
+	desired_version=$${package_version:-$(MEETILY_VERSION)}
+	installed=$$(dpkg-query -W -f='$${db:Status-Status} $${Version}' meetily 2>/dev/null || true)
+	if [[ "$(MEETILY_FORCE)" != 1 && $$installed == 'installed '* ]] &&
+	    dpkg --compare-versions "$${installed#installed }" ge "$$desired_version"; then
+	    printf 'Meetily %s is already installed.\n' "$${installed#installed }"
 	    exit 0
 	fi
-	$(MAKE) meetily-build
-	shopt -s nullglob
-	packages=("$(MEETILY_DIR)"/target/release/bundle/deb/*.deb)
-	[[ $${#packages[@]} == 1 ]] || { printf 'Expected one Meetily Debian package. Inspect %s/target/release/bundle/deb\n' "$(MEETILY_DIR)" >&2; exit 1; }
+	if [[ "$(MEETILY_FORCE)" == 1 || -z $$package ]]; then
+	    $(MAKE) meetily-build
+	    find_meetily_package "$(MEETILY_VERSION)" yes
+	    [[ -n $$package ]] || { printf 'No usable Meetily package found.\n' >&2; exit 1; }
+	fi
 	apt_temp=$$(mktemp -d /tmp/deps-meetily.XXXXXXXX)
 	trap 'rm -rf -- "$$apt_temp"' EXIT
 	chmod 0755 "$$apt_temp"
-	install -m 0644 "$${packages[0]}" "$$apt_temp/meetily.deb"
+	install -m 0644 "$$package" "$$apt_temp/meetily.deb"
 	sudo apt-get install --yes -- "$$apt_temp/meetily.deb"
 
 .PHONY: steam-install

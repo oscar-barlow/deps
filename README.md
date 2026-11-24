@@ -13,6 +13,7 @@ change the NVIDIA driver, import SSH configuration or open applications.
 | --- | --- |
 | `make setup` | APT packages, Nix daemon, Neovim, Kitty, shell, Git signing, NFS, selected apps, audiobook applications and the three AI CLIs. |
 | `make install` | Install APT packages, Flatpak apps, AI CLIs, Tailscale and Meetily; record package inventories. |
+| `make refresh` | Run the regular install, upgrade installed APT packages and system Flatpaks, check for and install a newer Meetily release, and refresh package inventories. |
 | `make apt-install` | Configure external sources, refresh APT and install `aptfile.txt`; record the APT inventory. |
 | `make repos` | Install public fallback keys/source files, ensure extrepo is installed, enable `apt-repos.txt` and refresh APT. |
 | `make dotfiles` | Use GNU Stow to link all user configuration packages and include the Git settings; no package installation or service changes. |
@@ -30,7 +31,8 @@ change the NVIDIA driver, import SSH configuration or open applications.
 | `make steam-install` | Detect the installed NVIDIA graphics-library package and install its matching i386 package, Steam and recommended dependencies. |
 | `make tailscale-install` | Install Tailscale through extrepo/APT and enable its daemon; prints the command for account login. |
 | `make meetily-build` | Build pinned Meetily Community Edition into a Debian package with Vulkan acceleration. |
-| `make meetily-install` | Build Meetily and install its Debian package through APT; included in `make install` and `make setup`. |
+| `make meetily-update` | Check the latest stable upstream release and build it if the local Debian package is older or missing. |
+| `make meetily-install` | Install the newest eligible local Meetily package, building the pinned release if needed; included in `make install` and `make setup`. |
 
 Tailscale is declared in `apt-repos.txt` and `aptfile.txt`, using the existing
 extrepo machinery for its source and signing key. Run `make tailscale-install`,
@@ -47,10 +49,15 @@ Rust builds use `--locked`. Source/build output lives under
 `~/.local/share/deps/meetily-tools`. Neither is stored in this repository.
 Override `MEETILY_DIR` or `MEETILY_TOOLS` to relocate them.
 
-Run `make meetily-install` to build and install the desktop app. Installation
-skips an already installed Meetily, and builds reuse an existing Debian package.
-Use `MEETILY_FORCE=1` to rebuild and reinstall after changing the pinned revision
-or GPU mode. Vulkan is the
+Run `make meetily-update` to check GitHub and build a newer stable release.
+It compares the upstream release with the version recorded inside the local
+Debian package. Run `make meetily-install` to install the newest local package
+at or above the pinned version. If no such package exists, it builds the pinned
+release as needed. It skips installation if the installed version is already
+as new as the candidate. Regular installation uses local information for this
+check. Use `MEETILY_FORCE=1` with `meetily-build` or `meetily-install` to rebuild
+the pinned release after changing its revision or GPU mode, or with
+`meetily-update` to rebuild the latest stable release. Vulkan is the
 default for this laptop; `make meetily-install MEETILY_GPU=cpu` builds without
 GPU features. `MEETILY_GPU=cuda` requires a compatible CUDA toolkit installed
 separately. The build downloads npm/Cargo dependencies and upstream build-time
