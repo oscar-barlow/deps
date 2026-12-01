@@ -90,6 +90,10 @@ rclone
 handbrake
 handbrake-cli
 
+# Games
+steam-installer
+gamescope
+
 # Zoom
 libxcb-xtest0
 

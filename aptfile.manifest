@@ -6,8 +6,8 @@ Listing...
 0install/resolute 2.18-2.2 amd64
 0xffff/resolute 0.9-1build1 amd64
 1oom/resolute 1.11.7-1 amd64
-1password-cli/stable,now 2.42.0-1 amd64 [installed]
-1password/stable,now 8.12.46 amd64 [installed]
+1password-cli/stable,now 2.43.0-1 amd64 [installed]
+1password/stable,now 8.12.48 amd64 [installed]
 2048-qt/resolute 0.1.6-2ubuntu2 amd64
 2048/resolute 1.0.3-1build1 amd64
 2ping/resolute,resolute 4.5-2 all
@@ -529,30 +529,30 @@ ap51-flash/resolute 2025.0-1build1 amd64
 apache-arrow-testing/resolute,resolute 0.0+git20260310-1 all
 apache-parquet-testing/resolute,resolute 0.0+git20260304-1 all
 apache2-ai-bots/resolute,resolute 1.44+dfsg-2 all
-apache2-bin-dbgsym/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 amd64
-apache2-bin-dbgsym/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 i386
-apache2-bin/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 amd64
-apache2-bin/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 i386
-apache2-data/resolute-updates,resolute-updates,resolute-security,resolute-security 2.4.66-2ubuntu2.8 all
-apache2-dev/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 amd64
-apache2-dev/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 i386
-apache2-doc/resolute-updates,resolute-updates,resolute-security,resolute-security 2.4.66-2ubuntu2.8 all
-apache2-ssl-dev/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 amd64
-apache2-ssl-dev/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 i386
-apache2-suexec-custom-dbgsym/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 amd64
-apache2-suexec-custom-dbgsym/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 i386
-apache2-suexec-custom/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 amd64
-apache2-suexec-custom/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 i386
-apache2-suexec-pristine-dbgsym/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 amd64
-apache2-suexec-pristine-dbgsym/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 i386
-apache2-suexec-pristine/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 amd64
-apache2-suexec-pristine/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 i386
-apache2-utils-dbgsym/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 amd64
-apache2-utils-dbgsym/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 i386
-apache2-utils/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 amd64
-apache2-utils/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 i386
-apache2/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 amd64
-apache2/resolute-updates,resolute-security 2.4.66-2ubuntu2.8 i386
+apache2-bin-dbgsym/resolute-security 2.4.66-2ubuntu2.9 amd64
+apache2-bin-dbgsym/resolute-security 2.4.66-2ubuntu2.9 i386
+apache2-bin/resolute-security 2.4.66-2ubuntu2.9 amd64
+apache2-bin/resolute-security 2.4.66-2ubuntu2.9 i386
+apache2-data/resolute-security,resolute-security 2.4.66-2ubuntu2.9 all
+apache2-dev/resolute-security 2.4.66-2ubuntu2.9 amd64
+apache2-dev/resolute-security 2.4.66-2ubuntu2.9 i386
+apache2-doc/resolute-security,resolute-security 2.4.66-2ubuntu2.9 all
+apache2-ssl-dev/resolute-security 2.4.66-2ubuntu2.9 amd64
+apache2-ssl-dev/resolute-security 2.4.66-2ubuntu2.9 i386
+apache2-suexec-custom-dbgsym/resolute-security 2.4.66-2ubuntu2.9 amd64
+apache2-suexec-custom-dbgsym/resolute-security 2.4.66-2ubuntu2.9 i386
+apache2-suexec-custom/resolute-security 2.4.66-2ubuntu2.9 amd64
+apache2-suexec-custom/resolute-security 2.4.66-2ubuntu2.9 i386
+apache2-suexec-pristine-dbgsym/resolute-security 2.4.66-2ubuntu2.9 amd64
+apache2-suexec-pristine-dbgsym/resolute-security 2.4.66-2ubuntu2.9 i386
+apache2-suexec-pristine/resolute-security 2.4.66-2ubuntu2.9 amd64
+apache2-suexec-pristine/resolute-security 2.4.66-2ubuntu2.9 i386
+apache2-utils-dbgsym/resolute-security 2.4.66-2ubuntu2.9 amd64
+apache2-utils-dbgsym/resolute-security 2.4.66-2ubuntu2.9 i386
+apache2-utils/resolute-security 2.4.66-2ubuntu2.9 amd64
+apache2-utils/resolute-security 2.4.66-2ubuntu2.9 i386
+apache2/resolute-security 2.4.66-2ubuntu2.9 amd64
+apache2/resolute-security 2.4.66-2ubuntu2.9 i386
 apacheds/resolute,resolute 2.0.0~M26-5build1 all
 apachetop/resolute 0.23.2-4 amd64
 apbs-data/resolute,resolute 3.4.1-7build1 all
@@ -1147,7 +1147,7 @@ aurora/resolute 1.9.4-0ubuntu2 amd64
 ausweisapp2/resolute,resolute 2.5.0-1 all
 ausweisapp/resolute 2.5.0-1 amd64
 authbind/resolute 2.2.0ubuntu2 amd64
-authd/resolute-updates,resolute-security 0.6.1ubuntu0.1 amd64
+authd/resolute-security 0.6.1ubuntu0.2 amd64
 authprogs/resolute,resolute 0.7.5-2build1 all
 authselect/resolute 1.7.1-1 amd64
 auto-07p/resolute 0.9.2+dfsg-3.1build1 amd64
@@ -1251,7 +1251,7 @@ awit-dbackup/resolute,resolute 0.0.22-1.1build1 all
 awl-doc/resolute,resolute 0.64-1.1build1 all
 aws-nuke/resolute 2.16.0-1build2 amd64
 awscli/resolute,resolute 2.31.35-1 all
-awstats/resolute,resolute 8.0-4 all
+awstats/resolute-security,resolute-security 8.0-4ubuntu0.1 all
 ax25-apps/resolute 0.0.8-rc5+git20230513+afc4a5f-4 amd64
 ax25-tools/resolute 0.0.10-rc5+git20230513+d3e6d4f-3build1 amd64
 ax25-xtools/resolute 0.0.10-rc5+git20230513+d3e6d4f-3build1 amd64
@@ -1387,7 +1387,7 @@ barrnap/resolute,resolute 0.9+dfsg-4build1 all
 bart-cuda/resolute 0.8.00-2build3 amd64
 bart-view/resolute 0.3.00-1build4 amd64
 bart/resolute 0.9.00-3build1 amd64
-base-files/resolute-updates 14ubuntu6.3 amd64 [upgradable from: 14ubuntu6.2]
+base-files/resolute-updates,now 14ubuntu6.3 amd64 [installed,automatic]
 base-files/resolute-updates 14ubuntu6.3 i386
 base-passwd/resolute,now 3.6.8 amd64 [installed,automatic]
 base-passwd/resolute 3.6.8 i386
@@ -1586,40 +1586,40 @@ binoculars-doc/resolute,resolute 0.0.19-1build1 all
 binoculars/resolute,resolute 0.0.19-1build1 all
 binpac/resolute 0.59.0-1build1 amd64
 binstats/resolute,resolute 1.08-10build1 all
-binutils-aarch64-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-aarch64-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-aarch64-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-aarch64-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-alpha-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-alpha-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-alpha-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-alpha-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-arc-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-arc-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-arc-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-arc-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-arm-linux-gnueabi-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-arm-linux-gnueabi-dbg/resolute 2.46-3ubuntu2 i386
-binutils-arm-linux-gnueabi/resolute 2.46-3ubuntu2 amd64
-binutils-arm-linux-gnueabi/resolute 2.46-3ubuntu2 i386
-binutils-arm-linux-gnueabihf-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-arm-linux-gnueabihf-dbg/resolute 2.46-3ubuntu2 i386
-binutils-arm-linux-gnueabihf/resolute 2.46-3ubuntu2 amd64
-binutils-arm-linux-gnueabihf/resolute 2.46-3ubuntu2 i386
+binutils-aarch64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-aarch64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-aarch64-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-aarch64-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-alpha-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-alpha-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-alpha-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-alpha-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-arc-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-arc-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-arc-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-arc-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-arm-linux-gnueabi-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-arm-linux-gnueabi-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-arm-linux-gnueabi/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-arm-linux-gnueabi/resolute-security 2.46-3ubuntu2.1 i386
+binutils-arm-linux-gnueabihf-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-arm-linux-gnueabihf-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-arm-linux-gnueabihf/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-arm-linux-gnueabihf/resolute-security 2.46-3ubuntu2.1 i386
 binutils-arm-none-eabi/resolute 2.45.50.20251209-1ubuntu1+23build1 amd64
 binutils-avr/resolute 2.43.50.20250108-1build1 amd64
 binutils-bpf/resolute 2.46-3ubuntu2+2 amd64
-binutils-common/resolute,now 2.46-3ubuntu2 amd64 [installed,automatic]
-binutils-common/resolute 2.46-3ubuntu2 i386
-binutils-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-dbg/resolute 2.46-3ubuntu2 i386
-binutils-dev/resolute 2.46-3ubuntu2 amd64
-binutils-dev/resolute 2.46-3ubuntu2 i386
+binutils-common/resolute-security,now 2.46-3ubuntu2.1 amd64 [installed,automatic]
+binutils-common/resolute-security 2.46-3ubuntu2.1 i386
+binutils-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-dev/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-dev/resolute-security 2.46-3ubuntu2.1 i386
 binutils-djgpp/resolute 2.35.1+dfsg-2 amd64
-binutils-doc/resolute,resolute 2.46-3ubuntu2 all
-binutils-for-build/resolute,resolute 2.46-3ubuntu2 all
-binutils-for-host/resolute 2.46-3ubuntu2 amd64
-binutils-for-host/resolute 2.46-3ubuntu2 i386
+binutils-doc/resolute-security,resolute-security 2.46-3ubuntu2.1 all
+binutils-for-build/resolute-security,resolute-security 2.46-3ubuntu2.1 all
+binutils-for-host/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-for-host/resolute-security 2.46-3ubuntu2.1 i386
 binutils-gold-aarch64-linux-gnu-dbg/resolute 2.44-3build1 amd64
 binutils-gold-aarch64-linux-gnu-dbg/resolute 2.44-3build1 i386
 binutils-gold-aarch64-linux-gnu/resolute 2.44-3build1 amd64
@@ -1679,31 +1679,31 @@ binutils-gold-x86-64-linux-gnux32/resolute 2.44-3build1 i386
 binutils-gold/resolute 2.44-3build1 amd64
 binutils-gold/resolute 2.44-3build1 i386
 binutils-h8300-hms/resolute 2.16.1-15 amd64
-binutils-hppa-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-hppa-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-hppa-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-hppa-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-hppa64-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-hppa64-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-hppa64-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-hppa64-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-i686-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-i686-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-i686-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-i686-gnu/resolute 2.46-3ubuntu2 i386
-binutils-i686-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-i686-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-i686-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-i686-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-loongarch64-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-loongarch64-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-loongarch64-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-loongarch64-linux-gnu/resolute 2.46-3ubuntu2 i386
+binutils-hppa-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-hppa-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-hppa-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-hppa-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-hppa64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-hppa64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-hppa64-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-hppa64-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-i686-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-i686-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-i686-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-i686-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-i686-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-i686-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-i686-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-i686-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-loongarch64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-loongarch64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-loongarch64-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-loongarch64-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
 binutils-m68hc1x/resolute 1:2.45.50.20251209+3.5.3build1 amd64
-binutils-m68k-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-m68k-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-m68k-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-m68k-linux-gnu/resolute 2.46-3ubuntu2 i386
+binutils-m68k-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-m68k-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-m68k-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-m68k-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
 binutils-mingw-w64-all/resolute,resolute 2.45.90.20260125-1ubuntu1+13.3 all
 binutils-mingw-w64-base/resolute 2.45.90.20260125-1ubuntu1+13.3 amd64
 binutils-mingw-w64-base/resolute 2.45.90.20260125-1ubuntu1+13.3 i386
@@ -1742,64 +1742,64 @@ binutils-mipsisa64r6el-linux-gnuabi64-dbg/resolute 2.45.90.20260125-1ubuntu1cros
 binutils-mipsisa64r6el-linux-gnuabi64/resolute 2.45.90.20260125-1ubuntu1cross1 amd64
 binutils-mipsisa64r6el-linux-gnuabin32-dbg/resolute 2.45.90.20260125-1ubuntu1cross1 amd64
 binutils-mipsisa64r6el-linux-gnuabin32/resolute 2.45.90.20260125-1ubuntu1cross1 amd64
-binutils-multiarch-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-multiarch-dbg/resolute 2.46-3ubuntu2 i386
-binutils-multiarch-dev/resolute 2.46-3ubuntu2 amd64
-binutils-multiarch-dev/resolute 2.46-3ubuntu2 i386
-binutils-multiarch/resolute 2.46-3ubuntu2 amd64
-binutils-multiarch/resolute 2.46-3ubuntu2 i386
+binutils-multiarch-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-multiarch-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-multiarch-dev/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-multiarch-dev/resolute-security 2.46-3ubuntu2.1 i386
+binutils-multiarch/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-multiarch/resolute-security 2.46-3ubuntu2.1 i386
 binutils-or1k-elf/resolute 2.46-3ubuntu2+1.0.13build1 amd64
-binutils-powerpc-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-powerpc-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-powerpc-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-powerpc-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-powerpc64-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-powerpc64-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-powerpc64-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-powerpc64-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-powerpc64le-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-powerpc64le-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-powerpc64le-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-powerpc64le-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-riscv64-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-riscv64-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-riscv64-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-riscv64-linux-gnu/resolute 2.46-3ubuntu2 i386
+binutils-powerpc-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-powerpc-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-powerpc-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-powerpc-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-powerpc64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-powerpc64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-powerpc64-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-powerpc64-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-powerpc64le-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-powerpc64le-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-powerpc64le-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-powerpc64le-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-riscv64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-riscv64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-riscv64-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-riscv64-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
 binutils-riscv64-unknown-elf/resolute 2.45.50.20251209-1ubuntu1+7build1 amd64
-binutils-s390x-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-s390x-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-s390x-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-s390x-linux-gnu/resolute 2.46-3ubuntu2 i386
+binutils-s390x-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-s390x-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-s390x-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-s390x-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
 binutils-sh-elf/resolute 2.46+3build1 amd64
-binutils-sh4-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-sh4-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-sh4-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-sh4-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-source/resolute,resolute 2.46-3ubuntu2 all
-binutils-sparc-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-sparc-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-sparc-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-sparc-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-sparc64-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-sparc64-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-sparc64-linux-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-sparc64-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-x86-64-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-x86-64-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-x86-64-gnu/resolute 2.46-3ubuntu2 amd64
-binutils-x86-64-gnu/resolute 2.46-3ubuntu2 i386
-binutils-x86-64-linux-gnu-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-x86-64-linux-gnu-dbg/resolute 2.46-3ubuntu2 i386
-binutils-x86-64-linux-gnu/resolute,now 2.46-3ubuntu2 amd64 [installed,automatic]
-binutils-x86-64-linux-gnu/resolute 2.46-3ubuntu2 i386
-binutils-x86-64-linux-gnux32-dbg/resolute 2.46-3ubuntu2 amd64
-binutils-x86-64-linux-gnux32-dbg/resolute 2.46-3ubuntu2 i386
-binutils-x86-64-linux-gnux32/resolute 2.46-3ubuntu2 amd64
-binutils-x86-64-linux-gnux32/resolute 2.46-3ubuntu2 i386
+binutils-sh4-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-sh4-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-sh4-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-sh4-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-source/resolute-security,resolute-security 2.46-3ubuntu2.1 all
+binutils-sparc-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-sparc-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-sparc-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-sparc-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-sparc64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-sparc64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-sparc64-linux-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-sparc64-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-x86-64-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-x86-64-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-x86-64-gnu/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-x86-64-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-x86-64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-x86-64-linux-gnu-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-x86-64-linux-gnu/resolute-security,now 2.46-3ubuntu2.1 amd64 [installed,automatic]
+binutils-x86-64-linux-gnu/resolute-security 2.46-3ubuntu2.1 i386
+binutils-x86-64-linux-gnux32-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-x86-64-linux-gnux32-dbg/resolute-security 2.46-3ubuntu2.1 i386
+binutils-x86-64-linux-gnux32/resolute-security 2.46-3ubuntu2.1 amd64
+binutils-x86-64-linux-gnux32/resolute-security 2.46-3ubuntu2.1 i386
 binutils-xtensa-lx106/resolute 2.45.50.20251209-1ubuntu1+6build1 amd64
 binutils-z80/resolute 2.45.50.20251209-1ubuntu1+5build1 amd64
-binutils/resolute,now 2.46-3ubuntu2 amd64 [installed,automatic]
-binutils/resolute 2.46-3ubuntu2 i386
+binutils/resolute-security,now 2.46-3ubuntu2.1 amd64 [installed,automatic]
+binutils/resolute-security 2.46-3ubuntu2.1 i386
 binwalk/resolute,resolute 2.4.3+dfsg1-2build1 all
 bio-eagle-examples/resolute,resolute 2.4.1-3build5 all
 bio-eagle/resolute 2.4.1-3build5 amd64
@@ -2070,7 +2070,7 @@ bpfcc-lua/resolute 0.35.0+ds-1ubuntu2 amd64
 bpfcc-tools/resolute,resolute,now 0.35.0+ds-1ubuntu2 all [installed,automatic]
 bpfilter/resolute 0.5.2-1 amd64
 bpfmon/resolute 2.53-1build1 amd64
-bpftool/resolute-security 7.7.0+7.0.0-44.44 amd64 [upgradable from: 7.7.0+7.0.0-43.43]
+bpftool/resolute-security,now 7.7.0+7.0.0-44.44 amd64 [installed,automatic]
 bpftop/resolute 0.7.1.4.gd579e4e-2 amd64
 bpftrace/resolute,now 0.25.0-1ubuntu1 amd64 [installed,automatic]
 bpftune/resolute 0.0~git20251206.4bcc284-1 amd64
@@ -2095,9 +2095,9 @@ brandy/resolute 1.23.6-1 amd64
 brasero-cdrkit/resolute 3.12.3-8 amd64
 brasero-common/resolute,resolute 3.12.3-8 all
 brasero/resolute 3.12.3-8 amd64
-brave-browser/stable,now 1.100.58 amd64 [installed]
+brave-browser/stable,now 1.100.59 amd64 [installed]
 brave-keyring/stable,now 1.20 all [installed,automatic]
-brave-origin/stable 1.100.58 amd64
+brave-origin/stable 1.100.59 amd64
 brazilian-conjugate/resolute,resolute 3.0~beta4-26 all
 breathe-doc/resolute,resolute 4.36.0-2 all
 brebis/resolute,resolute 0.10-4build1 all
@@ -2385,7 +2385,7 @@ c2hs/resolute 0.28.8-2 amd64
 c2x/resolute 2.42.a+ds-2 amd64
 c3270/resolute 4.3ga10-5build1 amd64
 ca-certificates-java/resolute-updates,resolute-updates,resolute-security,resolute-security 20260311ubuntu0.26.04.2 all
-ca-certificates/resolute-updates,resolute-updates,resolute-security,resolute-security,now 20260816ubuntu0.26.04.2 all [installed]
+ca-certificates/resolute-security,resolute-security,now 20261130ubuntu0.26.04.1 all [installed]
 cabal-debian/resolute 5.5-1 amd64
 cabal-install/resolute 3.12.1.0-1 amd64
 cabextract/resolute,now 1.11-2build1 amd64 [installed,automatic]
@@ -4379,7 +4379,7 @@ cyrus-murder/resolute 3.12.1-3 amd64
 cyrus-nntpd/resolute 3.12.1-3 amd64
 cyrus-pop3d/resolute 3.12.1-3 amd64
 cyrus-replication/resolute 3.12.1-3 amd64
-cyrus-sasl2-doc/resolute,resolute 2.1.28+dfsg1-9ubuntu3 all
+cyrus-sasl2-doc/resolute-security,resolute-security 2.1.28+dfsg1-9ubuntu3.1 all
 cysignals-tools/resolute,resolute 1.12.4+ds-1build1 all
 cytadela-data/resolute,resolute 1.1.0-5build1 all
 cytadela/resolute 1.1.0-5build1 amd64
@@ -6826,23 +6826,23 @@ exiflooter/resolute 1.0.0+git20231228.22e4700-2build1 amd64
 exifprobe/resolute 2.0.1+git20201230.eee65ff-2build1 amd64
 exiftags/resolute 1.01-8build1 amd64
 exiftran/resolute 2.14-3ubuntu1 amd64
-exim4-base/resolute-updates,resolute-security 4.99.1-1ubuntu1.5 amd64
-exim4-config/resolute-updates,resolute-updates,resolute-security,resolute-security 4.99.1-1ubuntu1.5 all
-exim4-daemon-heavy/resolute-updates,resolute-security 4.99.1-1ubuntu1.5 amd64
-exim4-daemon-light/resolute-updates,resolute-security 4.99.1-1ubuntu1.5 amd64
-exim4-dev/resolute-updates,resolute-security 4.99.1-1ubuntu1.5 amd64
+exim4-base/resolute-security 4.99.1-1ubuntu1.7 amd64
+exim4-config/resolute-security,resolute-security 4.99.1-1ubuntu1.7 all
+exim4-daemon-heavy/resolute-security 4.99.1-1ubuntu1.7 amd64
+exim4-daemon-light/resolute-security 4.99.1-1ubuntu1.7 amd64
+exim4-dev/resolute-security 4.99.1-1ubuntu1.7 amd64
 exim4-doc-html/resolute,resolute 4.99-1build1 all
 exim4-doc-info/resolute,resolute 4.99-1build1 all
-exim4/resolute-updates,resolute-updates,resolute-security,resolute-security 4.99.1-1ubuntu1.5 all
-eximon4/resolute-updates,resolute-security 4.99.1-1ubuntu1.5 amd64
+exim4/resolute-security,resolute-security 4.99.1-1ubuntu1.7 all
+eximon4/resolute-security 4.99.1-1ubuntu1.7 amd64
 exip/resolute 0.1.0-2build2 amd64
 exiv2/resolute 0.28.8+dfsg-1 amd64
 exmh/resolute,resolute 1:2.9.0-8build1 all
 exo-utils/resolute 4.20.0-1build1 amd64
 exonerate/resolute 2.4.0-5build3 amd64
 expand-region-el/resolute,resolute 1.0.0-2build1 all
-expat/resolute-updates,resolute-security 2.7.4-1ubuntu0.2 amd64
-expat/resolute-updates,resolute-security 2.7.4-1ubuntu0.2 i386
+expat/resolute-security 2.7.4-1ubuntu0.4 amd64
+expat/resolute-security 2.7.4-1ubuntu0.4 i386
 expect-lite/resolute,resolute 4.9.0-0ubuntu3 all
 expect/resolute 5.45.4-4build1 amd64
 expect/resolute 5.45.4-4build1 i386
@@ -9465,7 +9465,7 @@ games-tasks/resolute,resolute 5build1 all
 games-tetris/resolute,resolute 5build1 all
 games-toys/resolute,resolute 5build1 all
 games-typing/resolute,resolute 5build1 all
-gamescope/resolute 3.16.20+ds-1 amd64
+gamescope/resolute,now 3.16.20+ds-1 amd64 [installed]
 gamine-data/resolute,resolute 1.6-3 all
 gamine/resolute 1.6-3 amd64
 gammaray-dev/resolute 3.3.1-1ubuntu2 amd64
@@ -11854,7 +11854,7 @@ gir1.2-a11yprofilemanager-0.1/resolute 0.1.11-0ubuntu8 amd64
 gir1.2-abi-3.0/resolute 3.0.8+ds-2 amd64
 gir1.2-accounts-1.0/resolute 1.27-3 amd64
 gir1.2-accountsservice-1.0/resolute-updates,resolute-security,now 23.13.9-8ubuntu5.2 amd64 [installed,automatic]
-gir1.2-adw-1/resolute-updates 1.9.1-0ubuntu0.2 amd64 [upgradable from: 1.9.1-0ubuntu0.1]
+gir1.2-adw-1/resolute-updates,now 1.9.1-0ubuntu0.2 amd64 [installed,automatic]
 gir1.2-ags-7.0/resolute 7.7.5-2build1 amd64
 gir1.2-agsaudio-7.0/resolute 7.7.5-2build1 amd64
 gir1.2-agsgui-7.0/resolute 7.7.5-2build1 amd64
@@ -12126,14 +12126,14 @@ gir1.2-modemmanager-1.0/resolute 1.25.95-1ubuntu1 amd64
 gir1.2-modemmanager-1.0/resolute 1.25.95-1ubuntu1 i386
 gir1.2-modulemd-2.0/resolute 2.15.2-3 amd64
 gir1.2-msg-1/resolute 0.3.3-3build1 amd64
-gir1.2-mutter-18/resolute-updates 50.1-0ubuntu2.5 amd64 [upgradable from: 50.1-0ubuntu2.4]
+gir1.2-mutter-18/resolute-updates,now 50.1-0ubuntu2.5 amd64 [installed,automatic]
 gir1.2-mypaint-1.5/resolute 1.6.0-4build1 amd64
 gir1.2-nautilus-4.1/resolute-updates 1:50.2.2-0ubuntu0.2 amd64
 gir1.2-nemo-3.0/resolute 6.4.5-1build1 amd64
 gir1.2-nice-0.1/resolute 0.1.23-2 amd64
 gir1.2-nice-0.1/resolute 0.1.23-2 i386
-gir1.2-nm-1.0/resolute-updates,resolute-security,now 1.54.3-2ubuntu3.1 amd64 [installed,automatic]
-gir1.2-nm-1.0/resolute-updates,resolute-security 1.54.3-2ubuntu3.1 i386
+gir1.2-nm-1.0/resolute-security,now 1.54.3-2ubuntu3.2 amd64 [installed,automatic]
+gir1.2-nm-1.0/resolute-security 1.54.3-2ubuntu3.2 i386
 gir1.2-nma-1.0/resolute 1.10.6-7 amd64
 gir1.2-nma4-1.0/resolute,now 1.10.6-7 amd64 [installed,automatic]
 gir1.2-notify-0.7/resolute,now 0.8.8-1 amd64 [installed,automatic]
@@ -17222,9 +17222,9 @@ grub2/resolute-updates 2.14-2ubuntu2.1 amd64
 grunt/resolute,resolute 1.6.1-2 all
 gsad/resolute 24.12.2-1 amd64
 gsalliere/resolute,resolute 0.10-3.1build1 all
-gsasl-common/resolute-updates,resolute-updates,resolute-security,resolute-security 2.2.2-4ubuntu1.1 all
-gsasl-doc/resolute-updates,resolute-updates,resolute-security,resolute-security 2.2.2-4ubuntu1.1 all
-gsasl/resolute-updates,resolute-security 2.2.2-4ubuntu1.1 amd64
+gsasl-common/resolute-security,resolute-security 2.2.2-4ubuntu1.2 all
+gsasl-doc/resolute-security,resolute-security 2.2.2-4ubuntu1.2 all
+gsasl/resolute-security 2.2.2-4ubuntu1.2 amd64
 gscan2pdf/resolute,resolute 2.13.5-3 all
 gsequencer-data/resolute,resolute 7.7.5-2build1 all
 gsequencer-doc/resolute,resolute 7.7.5-2build1 all
@@ -19811,34 +19811,34 @@ kraken2/resolute 2.1.3-1build1 amd64
 kraken/resolute 1.1.1-4build1 amd64
 kramdown/resolute,resolute 2.5.2-1 all
 krank/resolute,resolute 0.7+dfsg2-5build1 all
-krb5-admin-server/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 amd64
-krb5-admin-server/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
+krb5-admin-server/resolute-security 1.22.1-2ubuntu4.3 amd64
+krb5-admin-server/resolute-security 1.22.1-2ubuntu4.3 i386
 krb5-auth-dialog/resolute 43.0-1build3 amd64
 krb5-config/resolute,resolute 2.7ubuntu1 all
-krb5-doc/resolute-updates,resolute-updates,resolute-security,resolute-security 1.22.1-2ubuntu4.1 all
-krb5-gss-samples/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 amd64
-krb5-gss-samples/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
-krb5-k5tls/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 amd64
-krb5-k5tls/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
-krb5-kdc-ldap/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 amd64
-krb5-kdc-ldap/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
-krb5-kdc/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 amd64
-krb5-kdc/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
+krb5-doc/resolute-security,resolute-security 1.22.1-2ubuntu4.3 all
+krb5-gss-samples/resolute-security 1.22.1-2ubuntu4.3 amd64
+krb5-gss-samples/resolute-security 1.22.1-2ubuntu4.3 i386
+krb5-k5tls/resolute-security 1.22.1-2ubuntu4.3 amd64
+krb5-k5tls/resolute-security 1.22.1-2ubuntu4.3 i386
+krb5-kdc-ldap/resolute-security 1.22.1-2ubuntu4.3 amd64
+krb5-kdc-ldap/resolute-security 1.22.1-2ubuntu4.3 i386
+krb5-kdc/resolute-security 1.22.1-2ubuntu4.3 amd64
+krb5-kdc/resolute-security 1.22.1-2ubuntu4.3 i386
 krb5-keytab-backend/resolute,resolute 1.7 all
-krb5-kpropd/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 amd64
-krb5-kpropd/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
-krb5-locales/resolute-updates,resolute-updates,resolute-security,resolute-security,now 1.22.1-2ubuntu4.1 all [installed,automatic]
-krb5-multidev/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 amd64 [installed,automatic]
-krb5-multidev/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
-krb5-otp/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 amd64
-krb5-otp/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
-krb5-pkinit/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 amd64
-krb5-pkinit/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
+krb5-kpropd/resolute-security 1.22.1-2ubuntu4.3 amd64
+krb5-kpropd/resolute-security 1.22.1-2ubuntu4.3 i386
+krb5-locales/resolute-security,resolute-security,now 1.22.1-2ubuntu4.3 all [installed,automatic]
+krb5-multidev/resolute-security,now 1.22.1-2ubuntu4.3 amd64 [installed,automatic]
+krb5-multidev/resolute-security 1.22.1-2ubuntu4.3 i386
+krb5-otp/resolute-security 1.22.1-2ubuntu4.3 amd64
+krb5-otp/resolute-security 1.22.1-2ubuntu4.3 i386
+krb5-pkinit/resolute-security 1.22.1-2ubuntu4.3 amd64
+krb5-pkinit/resolute-security 1.22.1-2ubuntu4.3 i386
 krb5-strength/resolute 3.3-1 amd64
 krb5-sync-plugin/resolute 3.1-3build2 amd64
 krb5-sync-tools/resolute 3.1-3build2 amd64
-krb5-user/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 amd64
-krb5-user/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
+krb5-user/resolute-security 1.22.1-2ubuntu4.3 amd64
+krb5-user/resolute-security 1.22.1-2ubuntu4.3 i386
 krb5-wallet-client/resolute 1.7 amd64
 krb5-wallet-server/resolute,resolute 1.7 all
 krdc/resolute 4:25.12.3-0ubuntu1 amd64
@@ -20578,8 +20578,8 @@ lego/resolute 4.9.1-4 amd64
 lei/resolute,resolute 1.9.0-1build1 all
 leiningen/resolute,resolute 2.11.2-1build1 all
 lem/resolute 2025-03-13+dfsg-1build4 amd64
-lemon/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 amd64
-lemon/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 i386
+lemon/resolute-security 3.46.1-9ubuntu0.5 amd64
+lemon/resolute-security 3.46.1-9ubuntu0.5 i386
 lemonade-desktop/resolute,resolute 10.2.0-0ubuntu2 all
 lemonade-server/resolute 10.2.0-0ubuntu2 amd64
 lemonbar/resolute 1.5-1build1 amd64
@@ -21372,7 +21372,7 @@ libadolc-dev/resolute 2.7.2-9 amd64
 libadolc2t64/resolute 2.7.2-9 amd64
 libadplug-2.4-0/resolute 2.4+dfsg-2 amd64
 libadplug-dev/resolute 2.4+dfsg-2 amd64
-libadwaita-1-0/resolute-updates 1.9.1-0ubuntu0.2 amd64 [upgradable from: 1.9.1-0ubuntu0.1]
+libadwaita-1-0/resolute-updates,now 1.9.1-0ubuntu0.2 amd64 [installed,automatic]
 libadwaita-1-dev/resolute-updates 1.9.1-0ubuntu0.2 amd64
 libadwaita-1-doc/resolute-updates,resolute-updates 1.9.1-0ubuntu0.2 all
 libadwaita-1-examples/resolute-updates 1.9.1-0ubuntu0.2 amd64
@@ -21986,18 +21986,18 @@ libasn1-8t64-heimdal/resolute 7.8.git20221117.28daf24+dfsg-11ubuntu1 amd64
 libasn1-8t64-heimdal/resolute 7.8.git20221117.28daf24+dfsg-11ubuntu1 i386
 libasn1-combinators-ocaml-dev/resolute 0.3.2-1build6 amd64
 libasn1-combinators-ocaml/resolute 0.3.2-1build6 amd64
-libasound2-data/resolute-updates,resolute-updates,resolute-security,resolute-security,now 1.2.15.3-1ubuntu1.1 all [installed,automatic]
-libasound2-dev/resolute-updates,resolute-security,now 1.2.15.3-1ubuntu1.1 amd64 [installed]
-libasound2-dev/resolute-updates,resolute-security 1.2.15.3-1ubuntu1.1 i386
-libasound2-doc/resolute-updates,resolute-updates,resolute-security,resolute-security 1.2.15.3-1ubuntu1.1 all
+libasound2-data/resolute-security,resolute-security,now 1.2.15.3-1ubuntu1.2 all [installed,automatic]
+libasound2-dev/resolute-security,now 1.2.15.3-1ubuntu1.2 amd64 [installed]
+libasound2-dev/resolute-security 1.2.15.3-1ubuntu1.2 i386
+libasound2-doc/resolute-security,resolute-security 1.2.15.3-1ubuntu1.2 all
 libasound2-plugin-bluez/resolute 4.3.1-3.1 amd64
 libasound2-plugin-equal/resolute 0.6-8build4 amd64
-libasound2-plugin-smixer/resolute-updates,resolute-security 1.2.15.3-1ubuntu1.1 amd64
-libasound2-plugin-smixer/resolute-updates,resolute-security 1.2.15.3-1ubuntu1.1 i386
+libasound2-plugin-smixer/resolute-security 1.2.15.3-1ubuntu1.2 amd64
+libasound2-plugin-smixer/resolute-security 1.2.15.3-1ubuntu1.2 i386
 libasound2-plugins/resolute,now 1.2.12-2build1 amd64 [installed,automatic]
 libasound2-plugins/resolute,now 1.2.12-2build1 i386 [installed,automatic]
-libasound2t64/resolute-updates,resolute-security,now 1.2.15.3-1ubuntu1.1 amd64 [installed,automatic]
-libasound2t64/resolute-updates,resolute-security,now 1.2.15.3-1ubuntu1.1 i386 [installed,automatic]
+libasound2t64/resolute-security,now 1.2.15.3-1ubuntu1.2 amd64 [installed,automatic]
+libasound2t64/resolute-security,now 1.2.15.3-1ubuntu1.2 i386 [installed,automatic]
 libaspect-perl/resolute,resolute 1.04-3 all
 libaspectj-java/resolute,resolute 1.9.6-1build1 all
 libaspectj-maven-plugin-java/resolute,resolute 1.11-3build1 all
@@ -22133,10 +22133,10 @@ libatomic1/resolute,now 16-20260322-1ubuntu1 amd64 [installed,automatic]
 libatomic1/resolute,now 16-20260322-1ubuntu1 i386 [installed,automatic]
 libatomicbitvector-dev/resolute,resolute 0.0+git20200519.e295358-4 all
 libatompub-perl/resolute,resolute 0.3.7-7 all
-libatopology-dev/resolute-updates,resolute-security 1.2.15.3-1ubuntu1.1 amd64
-libatopology-dev/resolute-updates,resolute-security 1.2.15.3-1ubuntu1.1 i386
-libatopology2t64/resolute-updates,resolute-security,now 1.2.15.3-1ubuntu1.1 amd64 [installed,automatic]
-libatopology2t64/resolute-updates,resolute-security 1.2.15.3-1ubuntu1.1 i386
+libatopology-dev/resolute-security 1.2.15.3-1ubuntu1.2 amd64
+libatopology-dev/resolute-security 1.2.15.3-1ubuntu1.2 i386
+libatopology2t64/resolute-security,now 1.2.15.3-1ubuntu1.2 amd64 [installed,automatic]
+libatopology2t64/resolute-security 1.2.15.3-1ubuntu1.2 i386
 libatrildocument-dev/resolute 1.28.2-1 amd64
 libatrildocument3t64/resolute 1.28.2-1 amd64
 libatrilview-dev/resolute 1.28.2-1 amd64
@@ -22339,7 +22339,7 @@ libavif-dev/resolute 1.3.0-1ubuntu4 amd64
 libavif-dev/resolute 1.3.0-1ubuntu4 i386
 libavif-gdk-pixbuf/resolute 1.3.0-1ubuntu4 amd64
 libavif-gdk-pixbuf/resolute 1.3.0-1ubuntu4 i386
-libavif16/resolute 1.3.0-1ubuntu4 amd64
+libavif16/resolute,now 1.3.0-1ubuntu4 amd64 [installed,automatic]
 libavif16/resolute 1.3.0-1ubuntu4 i386
 libavifile-0.7-bin/resolute 1:0.7.48~20090503.ds-31 amd64
 libavifile-0.7-common/resolute,resolute 1:0.7.48~20090503.ds-31 all
@@ -22570,10 +22570,10 @@ libbinio-dev/resolute 1.5+dfsg-2.1 amd64
 libbinio1v5/resolute 1.5+dfsg-2.1 amd64
 libbiniou-ocaml-dev/resolute 1.2.2-4build5 amd64
 libbiniou-ocaml/resolute 1.2.2-4build5 amd64
-libbinutils-dbg/resolute 2.46-3ubuntu2 amd64
-libbinutils-dbg/resolute 2.46-3ubuntu2 i386
-libbinutils/resolute,now 2.46-3ubuntu2 amd64 [installed,automatic]
-libbinutils/resolute 2.46-3ubuntu2 i386
+libbinutils-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+libbinutils-dbg/resolute-security 2.46-3ubuntu2.1 i386
+libbinutils/resolute-security,now 2.46-3ubuntu2.1 amd64 [installed,automatic]
+libbinutils/resolute-security 2.46-3ubuntu2.1 i386
 libbio-alignio-stockholm-perl/resolute,resolute 1.7.3-2 all
 libbio-asn1-entrezgene-perl/resolute,resolute 1.730-3 all
 libbio-biblio-perl/resolute,resolute 1.70-2 all
@@ -25117,14 +25117,14 @@ libctapimkt1-dev/resolute 1.0.5~rc1-9build1 amd64
 libctapimkt1/resolute 1.0.5~rc1-9build1 amd64
 libctemplate-dev/resolute 2.4-4build1 amd64
 libctemplate3t64/resolute 2.4-4build1 amd64
-libctf-nobfd0-dbg/resolute 2.46-3ubuntu2 amd64
-libctf-nobfd0-dbg/resolute 2.46-3ubuntu2 i386
-libctf-nobfd0/resolute,now 2.46-3ubuntu2 amd64 [installed,automatic]
-libctf-nobfd0/resolute 2.46-3ubuntu2 i386
-libctf0-dbg/resolute 2.46-3ubuntu2 amd64
-libctf0-dbg/resolute 2.46-3ubuntu2 i386
-libctf0/resolute,now 2.46-3ubuntu2 amd64 [installed,automatic]
-libctf0/resolute 2.46-3ubuntu2 i386
+libctf-nobfd0-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+libctf-nobfd0-dbg/resolute-security 2.46-3ubuntu2.1 i386
+libctf-nobfd0/resolute-security,now 2.46-3ubuntu2.1 amd64 [installed,automatic]
+libctf-nobfd0/resolute-security 2.46-3ubuntu2.1 i386
+libctf0-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+libctf0-dbg/resolute-security 2.46-3ubuntu2.1 i386
+libctf0/resolute-security,now 2.46-3ubuntu2.1 amd64 [installed,automatic]
+libctf0/resolute-security 2.46-3ubuntu2.1 i386
 libctl-dev/resolute 4.5.1-3build1 amd64
 libctl-doc/resolute,resolute 4.5.1-3build1 all
 libctl7t64/resolute 4.5.1-3build1 amd64
@@ -25575,8 +25575,8 @@ libdbd-sybase-perl/resolute 1.26-2 amd64
 libdbd-xbase-perl/resolute,resolute 1:1.08-2 all
 libdbi-dev/resolute 0.9.0-6.1build2 amd64
 libdbi-doc/resolute,resolute 0.9.0-6.1build2 all
-libdbi-perl/resolute-updates,resolute-security,now 1.647-1ubuntu0.26.04.4 amd64 [installed,automatic]
-libdbi-perl/resolute-updates,resolute-security 1.647-1ubuntu0.26.04.4 i386
+libdbi-perl/resolute-security 1.647-1ubuntu0.26.04.5 amd64 [upgradable from: 1.647-1ubuntu0.26.04.4]
+libdbi-perl/resolute-security 1.647-1ubuntu0.26.04.5 i386
 libdbi-test-perl/resolute,resolute 0.001-4 all
 libdbi1t64/resolute 0.9.0-6.1build2 amd64
 libdbicx-sugar-perl/resolute,resolute 0.0200-4 all
@@ -26872,21 +26872,21 @@ libevdocument-4.0-6/resolute-updates,resolute-security 49~alpha-2ubuntu2.1 amd64
 libevdocument3-4t64/resolute 48.1+dfsg-1build1 amd64
 libevemu-dev/resolute 2.7.0-4build2 amd64
 libevemu3t64/resolute 2.7.0-4build2 amd64
-libevent-2.1-7t64/resolute-updates,resolute-security,now 2.1.12-stable-10ubuntu0.2 amd64 [installed,automatic]
-libevent-2.1-7t64/resolute-updates,resolute-security 2.1.12-stable-10ubuntu0.2 i386
-libevent-core-2.1-7t64/resolute-updates,resolute-security,now 2.1.12-stable-10ubuntu0.2 amd64 [installed,automatic]
-libevent-core-2.1-7t64/resolute-updates,resolute-security 2.1.12-stable-10ubuntu0.2 i386
-libevent-dev/resolute-updates,resolute-security 2.1.12-stable-10ubuntu0.2 amd64
-libevent-dev/resolute-updates,resolute-security 2.1.12-stable-10ubuntu0.2 i386
+libevent-2.1-7t64/resolute-security 2.1.12-stable-10ubuntu0.3 amd64 [upgradable from: 2.1.12-stable-10ubuntu0.2]
+libevent-2.1-7t64/resolute-security 2.1.12-stable-10ubuntu0.3 i386
+libevent-core-2.1-7t64/resolute-security 2.1.12-stable-10ubuntu0.3 amd64 [upgradable from: 2.1.12-stable-10ubuntu0.2]
+libevent-core-2.1-7t64/resolute-security 2.1.12-stable-10ubuntu0.3 i386
+libevent-dev/resolute-security 2.1.12-stable-10ubuntu0.3 amd64
+libevent-dev/resolute-security 2.1.12-stable-10ubuntu0.3 i386
 libevent-distributor-perl/resolute,resolute 0.06-1 all
 libevent-execflow-perl/resolute,resolute 0.64-0ubuntu5 all
-libevent-extra-2.1-7t64/resolute-updates,resolute-security,now 2.1.12-stable-10ubuntu0.2 amd64 [installed,automatic]
-libevent-extra-2.1-7t64/resolute-updates,resolute-security 2.1.12-stable-10ubuntu0.2 i386
-libevent-openssl-2.1-7t64/resolute-updates,resolute-security 2.1.12-stable-10ubuntu0.2 amd64
-libevent-openssl-2.1-7t64/resolute-updates,resolute-security 2.1.12-stable-10ubuntu0.2 i386
+libevent-extra-2.1-7t64/resolute-security 2.1.12-stable-10ubuntu0.3 amd64 [upgradable from: 2.1.12-stable-10ubuntu0.2]
+libevent-extra-2.1-7t64/resolute-security 2.1.12-stable-10ubuntu0.3 i386
+libevent-openssl-2.1-7t64/resolute-security 2.1.12-stable-10ubuntu0.3 amd64
+libevent-openssl-2.1-7t64/resolute-security 2.1.12-stable-10ubuntu0.3 i386
 libevent-perl/resolute 1.28-2build4 amd64
-libevent-pthreads-2.1-7t64/resolute-updates,resolute-security 2.1.12-stable-10ubuntu0.2 amd64
-libevent-pthreads-2.1-7t64/resolute-updates,resolute-security 2.1.12-stable-10ubuntu0.2 i386
+libevent-pthreads-2.1-7t64/resolute-security 2.1.12-stable-10ubuntu0.3 amd64
+libevent-pthreads-2.1-7t64/resolute-security 2.1.12-stable-10ubuntu0.3 i386
 libevent-rpc-perl/resolute,resolute 1.11-1 all
 libeventviews-data/resolute,resolute 4:25.12.3-0ubuntu1 all
 libeventviews-dev/resolute 4:25.12.3-0ubuntu1 amd64
@@ -26949,10 +26949,10 @@ libexodusii-dev/resolute 6.02.dfsg.1-12 amd64
 libexodusii5/resolute 6.02.dfsg.1-12 amd64
 libexpat-ocaml-dev/resolute 1.3.0-1build6 amd64
 libexpat-ocaml/resolute 1.3.0-1build6 amd64
-libexpat1-dev/resolute-updates,resolute-security,now 2.7.4-1ubuntu0.2 amd64 [installed,automatic]
-libexpat1-dev/resolute-updates,resolute-security 2.7.4-1ubuntu0.2 i386
-libexpat1/resolute-updates,resolute-security,now 2.7.4-1ubuntu0.2 amd64 [installed,automatic]
-libexpat1/resolute-updates,resolute-security,now 2.7.4-1ubuntu0.2 i386 [installed,automatic]
+libexpat1-dev/resolute-security 2.7.4-1ubuntu0.4 amd64 [upgradable from: 2.7.4-1ubuntu0.3]
+libexpat1-dev/resolute-security 2.7.4-1ubuntu0.4 i386
+libexpat1/resolute-security 2.7.4-1ubuntu0.4 amd64 [upgradable from: 2.7.4-1ubuntu0.3]
+libexpat1/resolute-security 2.7.4-1ubuntu0.4 i386 [upgradable from: 2.7.4-1ubuntu0.3]
 libexpect-ocaml-dev/resolute 0.0.6-4build12 amd64
 libexpect-ocaml/resolute 0.0.6-4build12 amd64
 libexpect-perl/resolute,resolute 1.38-1 all
@@ -28024,7 +28024,7 @@ libgatk-fermilite-java/resolute,resolute 1.2.1+dfsg-3 all
 libgatk-fermilite-jni/resolute 1.2.1+dfsg-3 amd64
 libgatk-native-bindings-java/resolute,resolute 1.1.0+dfsg-1 all
 libgauche-0.98-0/resolute 0.9.15-p2+20241205-4.1 amd64
-libgav1-2/resolute 0.20.0-2build1 amd64
+libgav1-2/resolute,now 0.20.0-2build1 amd64 [installed,automatic]
 libgav1-2/resolute 0.20.0-2build1 i386
 libgav1-bin/resolute 0.20.0-2build1 amd64
 libgav1-bin/resolute 0.20.0-2build1 i386
@@ -33277,12 +33277,12 @@ libgpod4t64/resolute,now 0.8.3-23 amd64 [installed,automatic]
 libgportugol-dev/resolute 1.2.0-1 amd64
 libgportugol0/resolute 1.2.0-1 amd64
 libgppcscconnectionplugin1/resolute 2.4.2+dfsg-1 amd64
-libgprofng-dev/resolute 2.46-3ubuntu2 amd64
-libgprofng-dev/resolute 2.46-3ubuntu2 i386
-libgprofng0-dbg/resolute 2.46-3ubuntu2 amd64
-libgprofng0-dbg/resolute 2.46-3ubuntu2 i386
-libgprofng0/resolute,now 2.46-3ubuntu2 amd64 [installed,automatic]
-libgprofng0/resolute 2.46-3ubuntu2 i386
+libgprofng-dev/resolute-security 2.46-3ubuntu2.1 amd64
+libgprofng-dev/resolute-security 2.46-3ubuntu2.1 i386
+libgprofng0-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+libgprofng0-dbg/resolute-security 2.46-3ubuntu2.1 i386
+libgprofng0/resolute-security,now 2.46-3ubuntu2.1 amd64 [installed,automatic]
+libgprofng0/resolute-security 2.46-3ubuntu2.1 i386
 libgps-dev/resolute 3.27.5-0.1 amd64
 libgps-point-perl/resolute,resolute 0.20-5 all
 libgps32/resolute 3.27.5-0.1 amd64
@@ -33394,8 +33394,8 @@ libgs-dev/resolute-updates,resolute-security 10.06.0~dfsg-3ubuntu1.2 i386
 libgs10-common/resolute-updates,resolute-updates,resolute-security,resolute-security,now 10.06.0~dfsg-3ubuntu1.2 all [installed,automatic]
 libgs10/resolute-updates,resolute-security,now 10.06.0~dfsg-3ubuntu1.2 amd64 [installed,automatic]
 libgs10/resolute-updates,resolute-security 10.06.0~dfsg-3ubuntu1.2 i386
-libgsasl-dev/resolute-updates,resolute-security 2.2.2-4ubuntu1.1 amd64
-libgsasl18/resolute-updates,resolute-security 2.2.2-4ubuntu1.1 amd64
+libgsasl-dev/resolute-security 2.2.2-4ubuntu1.2 amd64
+libgsasl18/resolute-security 2.2.2-4ubuntu1.2 amd64
 libgsecuredelete-dev/resolute 0.3-3.2build1 amd64
 libgsecuredelete0/resolute 0.3-3.2build1 amd64
 libgsettings-qt-dev/resolute 1.1.1-1 amd64
@@ -33436,8 +33436,8 @@ libgspell-1-dev/resolute 1.14.2-2 i386
 libgspell-1-doc/resolute,resolute 1.14.2-2 all
 libgss-dev/resolute 1.0.4-4build1 amd64
 libgss3/resolute 1.0.4-4build1 amd64
-libgssapi-krb5-2/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 amd64 [installed,automatic]
-libgssapi-krb5-2/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 i386 [installed,automatic]
+libgssapi-krb5-2/resolute-security,now 1.22.1-2ubuntu4.3 amd64 [installed,automatic]
+libgssapi-krb5-2/resolute-security,now 1.22.1-2ubuntu4.3 i386 [installed,automatic]
 libgssapi-perl/resolute 0.28-4build5 amd64
 libgssapi3t64-heimdal/resolute 7.8.git20221117.28daf24+dfsg-11ubuntu1 amd64
 libgssapi3t64-heimdal/resolute 7.8.git20221117.28daf24+dfsg-11ubuntu1 i386
@@ -33448,8 +33448,8 @@ libgssdp-1.6-dev/resolute 1.6.4-5 i386
 libgssdp-doc/resolute,resolute 1.6.4-5 all
 libgssglue-dev/resolute 0.9-2 amd64
 libgssglue1/resolute 0.9-2 amd64
-libgssrpc4t64/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 amd64 [installed,automatic]
-libgssrpc4t64/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
+libgssrpc4t64/resolute-security,now 1.22.1-2ubuntu4.3 amd64 [installed,automatic]
+libgssrpc4t64/resolute-security 1.22.1-2ubuntu4.3 i386
 libgstreamer-gl1.0-0/resolute-security,now 1.28.2-1ubuntu0.3 amd64 [installed,automatic]
 libgstreamer-gl1.0-0/resolute-security 1.28.2-1ubuntu0.3 i386
 libgstreamer-ocaml-dev/resolute 0.3.1-5build3 amd64
@@ -34666,7 +34666,7 @@ libinsane-dev/resolute 1.0.10-4build1 amd64
 libinsane-doc/resolute,resolute 1.0.10-4build1 all
 libinsane1/resolute 1.0.10-4build1 amd64
 libinsights-dev/resolute-updates 0.9.3ubuntu0.1 amd64
-libinsights0/resolute-updates 0.9.3ubuntu0.1 amd64 [upgradable from: 0.9.3ubuntu]
+libinsights0/resolute-updates,now 0.9.3ubuntu0.1 amd64 [installed,automatic]
 libinsighttoolkit5-dev/resolute 5.4.5-1build2 amd64
 libinsighttoolkit5.4/resolute 5.4.5-1build2 amd64
 libinspector-dev/resolute 1.1.0-2build1 amd64
@@ -35824,17 +35824,17 @@ libk3b-data/resolute,resolute 25.12.3-0ubuntu1 all
 libk3b-dev/resolute 25.12.3-0ubuntu1 amd64
 libk3b-extracodecs/resolute 25.12.3-0ubuntu1 amd64
 libk3b8t64/resolute 25.12.3-0ubuntu1 amd64
-libk5crypto3/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 amd64 [installed,automatic]
-libk5crypto3/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 i386 [installed,automatic]
+libk5crypto3/resolute-security,now 1.22.1-2ubuntu4.3 amd64 [installed,automatic]
+libk5crypto3/resolute-security,now 1.22.1-2ubuntu4.3 i386 [installed,automatic]
 libkaccounts6-2/resolute 4:25.12.3-0ubuntu1 amd64
 libkaccounts6-dev/resolute 4:25.12.3-0ubuntu1 amd64
 libkaddressbook-dev/resolute 4:25.12.3-0ubuntu1 amd64
-libkadm5clnt-mit12/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 amd64 [installed,automatic]
-libkadm5clnt-mit12/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
+libkadm5clnt-mit12/resolute-security,now 1.22.1-2ubuntu4.3 amd64 [installed,automatic]
+libkadm5clnt-mit12/resolute-security 1.22.1-2ubuntu4.3 i386
 libkadm5clnt7t64-heimdal/resolute 7.8.git20221117.28daf24+dfsg-11ubuntu1 amd64
 libkadm5clnt7t64-heimdal/resolute 7.8.git20221117.28daf24+dfsg-11ubuntu1 i386
-libkadm5srv-mit12/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 amd64 [installed,automatic]
-libkadm5srv-mit12/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
+libkadm5srv-mit12/resolute-security,now 1.22.1-2ubuntu4.3 amd64 [installed,automatic]
+libkadm5srv-mit12/resolute-security 1.22.1-2ubuntu4.3 i386
 libkadm5srv8t64-heimdal/resolute 7.8.git20221117.28daf24+dfsg-11ubuntu1 amd64
 libkadm5srv8t64-heimdal/resolute 7.8.git20221117.28daf24+dfsg-11ubuntu1 i386
 libkafs-client-dev/resolute 0.5-5build1 amd64
@@ -35882,8 +35882,8 @@ libkdb3-dev/resolute 3.2.0-9build1 amd64
 libkdb3-driver-mysql/resolute 3.2.0-9build1 amd64
 libkdb3-driver-postgresql/resolute 3.2.0-9build1 amd64
 libkdb3-driver-sqlite/resolute 3.2.0-9build1 amd64
-libkdb5-10t64/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 amd64 [installed,automatic]
-libkdb5-10t64/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
+libkdb5-10t64/resolute-security,now 1.22.1-2ubuntu4.3 amd64 [installed,automatic]
+libkdb5-10t64/resolute-security 1.22.1-2ubuntu4.3 i386
 libkdc2t64-heimdal/resolute 7.8.git20221117.28daf24+dfsg-11ubuntu1 amd64
 libkdc2t64-heimdal/resolute 7.8.git20221117.28daf24+dfsg-11ubuntu1 i386
 libkdcrawqt6-5/resolute 25.12.3-0ubuntu1 amd64
@@ -36765,20 +36765,20 @@ libkpublictransport1/resolute 25.12.3-0ubuntu1 amd64
 libkpublictransportonboard1/resolute 25.12.3-0ubuntu1 amd64
 libkquickcontrolsprivate0/resolute 6.24.0-0ubuntu1 amd64
 libkquickimageeditor1/resolute-updates 0.6.0-2ubuntu0.1 amd64
-libkrad-dev/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 amd64
-libkrad-dev/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
-libkrad0/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 amd64
-libkrad0/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
+libkrad-dev/resolute-security 1.22.1-2ubuntu4.3 amd64
+libkrad-dev/resolute-security 1.22.1-2ubuntu4.3 i386
+libkrad0/resolute-security 1.22.1-2ubuntu4.3 amd64
+libkrad0/resolute-security 1.22.1-2ubuntu4.3 i386
 libkrb5-26t64-heimdal/resolute 7.8.git20221117.28daf24+dfsg-11ubuntu1 amd64
 libkrb5-26t64-heimdal/resolute 7.8.git20221117.28daf24+dfsg-11ubuntu1 i386
-libkrb5-3/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 amd64 [installed,automatic]
-libkrb5-3/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 i386 [installed,automatic]
-libkrb5-dbg/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 amd64
-libkrb5-dbg/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
-libkrb5-dev/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 amd64 [installed,automatic]
-libkrb5-dev/resolute-updates,resolute-security 1.22.1-2ubuntu4.1 i386
-libkrb5support0/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 amd64 [installed,automatic]
-libkrb5support0/resolute-updates,resolute-security,now 1.22.1-2ubuntu4.1 i386 [installed,automatic]
+libkrb5-3/resolute-security,now 1.22.1-2ubuntu4.3 amd64 [installed,automatic]
+libkrb5-3/resolute-security,now 1.22.1-2ubuntu4.3 i386 [installed,automatic]
+libkrb5-dbg/resolute-security 1.22.1-2ubuntu4.3 amd64
+libkrb5-dbg/resolute-security 1.22.1-2ubuntu4.3 i386
+libkrb5-dev/resolute-security,now 1.22.1-2ubuntu4.3 amd64 [installed,automatic]
+libkrb5-dev/resolute-security 1.22.1-2ubuntu4.3 i386
+libkrb5support0/resolute-security,now 1.22.1-2ubuntu4.3 amd64 [installed,automatic]
+libkrb5support0/resolute-security,now 1.22.1-2ubuntu4.3 i386 [installed,automatic]
 libkreport-data/resolute,resolute 3.2.0-6 all
 libkreport3-4/resolute 3.2.0-6 amd64
 libkreport3-dev/resolute 3.2.0-6 amd64
@@ -37086,7 +37086,7 @@ liblibrecast0.6/resolute 0.11.2-2 amd64
 liblibreoffice-java/resolute-updates,resolute-updates,resolute-security,resolute-security 4:26.2.6.3-0ubuntu0.26.04.2 all
 liblibreofficekitgtk/resolute-updates,resolute-security 4:26.2.6.3-0ubuntu0.26.04.2 amd64
 libliftoff-dev/resolute 0.5.0-1.1build1 amd64
-libliftoff0/resolute 0.5.0-1.1build1 amd64
+libliftoff0/resolute,now 0.5.0-1.1build1 amd64 [installed,automatic]
 libliggghts-dev/resolute 3.8.0+repack1-14build1 amd64
 libliggghts3t64/resolute 3.8.0+repack1-14build1 amd64
 liblightcouch-java/resolute,resolute 0.2.0-1build1 all
@@ -39084,7 +39084,7 @@ libmusicbrainz5cc2v5/resolute 5.1.0+git20150707-12 amd64
 libmustache-d-dev/resolute 0.1.4-1ubuntu1 amd64
 libmustache-d0/resolute 0.1.4-1ubuntu1 amd64
 libmustache-java/resolute,resolute 0.9.1-1build1 all
-libmutter-18-0/resolute-updates 50.1-0ubuntu2.5 amd64 [upgradable from: 50.1-0ubuntu2.4]
+libmutter-18-0/resolute-updates,now 50.1-0ubuntu2.5 amd64 [installed,automatic]
 libmutter-18-dev/resolute-updates 50.1-0ubuntu2.5 amd64
 libmutter-test-18/resolute-updates 50.1-0ubuntu2.5 amd64
 libmvel-java/resolute,resolute 2.5.2-1 all
@@ -39691,10 +39691,10 @@ libnlopt-cxx0/resolute 2.7.1-7.1ubuntu1 amd64
 libnlopt-dev/resolute 2.7.1-7.1ubuntu1 amd64
 libnlopt-guile0/resolute 2.7.1-7.1ubuntu1 amd64
 libnlopt0/resolute 2.7.1-7.1ubuntu1 amd64
-libnm-dev/resolute-updates,resolute-security 1.54.3-2ubuntu3.1 amd64
-libnm-dev/resolute-updates,resolute-security 1.54.3-2ubuntu3.1 i386
-libnm0/resolute-updates,resolute-security,now 1.54.3-2ubuntu3.1 amd64 [installed,automatic]
-libnm0/resolute-updates,resolute-security,now 1.54.3-2ubuntu3.1 i386 [installed,automatic]
+libnm-dev/resolute-security 1.54.3-2ubuntu3.2 amd64
+libnm-dev/resolute-security 1.54.3-2ubuntu3.2 i386
+libnm0/resolute-security,now 1.54.3-2ubuntu3.2 amd64 [installed,automatic]
+libnm0/resolute-security,now 1.54.3-2ubuntu3.2 i386 [installed,automatic]
 libnma-common/resolute,resolute,now 1.10.6-7 all [installed,automatic]
 libnma-dev/resolute 1.10.6-7 amd64
 libnma-doc/resolute,resolute 1.10.6-7 all
@@ -39799,7 +39799,7 @@ libnss-resolve/resolute-updates 259.9-0ubuntu0.1 i386
 libnss-sss/resolute-updates,now 2.12.0-1ubuntu5.5 amd64 [installed,automatic]
 libnss-sss/resolute-updates 2.12.0-1ubuntu5.5 i386
 libnss-sudo/resolute-updates,resolute-updates,resolute-security,resolute-security 1.9.17p2-1ubuntu3.2 all
-libnss-systemd/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+libnss-systemd/resolute-updates,now 259.9-0ubuntu0.1 amd64 [installed,automatic]
 libnss-systemd/resolute-updates 259.9-0ubuntu0.1 i386
 libnss-tls/resolute 1.1-4build1 amd64
 libnss-unknown/resolute 0.0.2-4build1 amd64
@@ -39879,7 +39879,7 @@ libnvidia-cfg1-595/resolute-updates,resolute-security 595.99.02-0ubuntu0.26.04.1
 libnvidia-cfg1-610/resolute-updates,resolute-security 610.57.04-0ubuntu0.26.04.4 amd64
 libnvidia-cfg1-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 libnvidia-cfg1-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
-libnvidia-cfg1/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
+libnvidia-cfg1/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
 libnvidia-common-535-server/resolute-updates,resolute-updates,resolute-security,resolute-security 580.178.04-0ubuntu0.26.04.1 all
 libnvidia-common-535/resolute-updates,resolute-updates,resolute-security,resolute-security 580.178.04-0ubuntu0.26.04.1 all
 libnvidia-common-550-server/resolute,resolute 550.163.01-0ubuntu4 all
@@ -39906,7 +39906,7 @@ libnvidia-common-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu
 libnvidia-common-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
 libnvidia-common-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 libnvidia-common-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
-libnvidia-common/tuxedo,tuxedo,now 2:580.178.04-1tux1 all [installed,automatic]
+libnvidia-common/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
 libnvidia-common/tuxedo 2:620.70.06-0tux2 i386
 libnvidia-compute-535-server/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
 libnvidia-compute-535-server/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 i386
@@ -39942,8 +39942,8 @@ libnvidia-compute-615-server/resolute-updates,resolute-security 615.71.09-0ubunt
 libnvidia-compute-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
 libnvidia-compute-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 libnvidia-compute-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
-libnvidia-compute/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
-libnvidia-compute/tuxedo,now 2:580.178.04-1tux1 i386 [installed,automatic]
+libnvidia-compute/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
+libnvidia-compute/tuxedo,now 2:620.70.06-0tux2 i386 [installed,automatic]
 libnvidia-decode-535-server/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
 libnvidia-decode-535-server/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 i386
 libnvidia-decode-535/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
@@ -39978,8 +39978,8 @@ libnvidia-decode-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu
 libnvidia-decode-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
 libnvidia-decode-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 libnvidia-decode-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
-libnvidia-decode/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
-libnvidia-decode/tuxedo,now 2:580.178.04-1tux1 i386 [installed,automatic]
+libnvidia-decode/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
+libnvidia-decode/tuxedo,now 2:620.70.06-0tux2 i386 [installed,automatic]
 libnvidia-egl-gbm1/resolute 1.1.2.1-1 amd64
 libnvidia-egl-wayland-dev/resolute 1:1.1.21-1 amd64
 libnvidia-egl-wayland-dev/resolute 1:1.1.21-1 i386
@@ -40021,8 +40021,8 @@ libnvidia-encode-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu
 libnvidia-encode-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
 libnvidia-encode-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 libnvidia-encode-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
-libnvidia-encode/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
-libnvidia-encode/tuxedo,now 2:580.178.04-1tux1 i386 [installed,automatic]
+libnvidia-encode/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
+libnvidia-encode/tuxedo,now 2:620.70.06-0tux2 i386 [installed,automatic]
 libnvidia-extra-535-server/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
 libnvidia-extra-535-server/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 i386
 libnvidia-extra-535/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
@@ -40057,8 +40057,8 @@ libnvidia-extra-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0
 libnvidia-extra-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
 libnvidia-extra-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 libnvidia-extra-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
-libnvidia-extra/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
-libnvidia-extra/tuxedo 2:580.178.04-1tux1 i386
+libnvidia-extra/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
+libnvidia-extra/tuxedo 2:620.70.06-0tux2 i386
 libnvidia-fbc1-535-server/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
 libnvidia-fbc1-535-server/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 i386
 libnvidia-fbc1-535/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
@@ -40093,8 +40093,8 @@ libnvidia-fbc1-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.
 libnvidia-fbc1-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
 libnvidia-fbc1-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 libnvidia-fbc1-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
-libnvidia-fbc1/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
-libnvidia-fbc1/tuxedo,now 2:580.178.04-1tux1 i386 [installed,automatic]
+libnvidia-fbc1/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
+libnvidia-fbc1/tuxedo,now 2:620.70.06-0tux2 i386 [installed,automatic]
 libnvidia-gl-535-server/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
 libnvidia-gl-535-server/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 i386
 libnvidia-gl-535/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
@@ -40129,8 +40129,8 @@ libnvidia-gl-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26
 libnvidia-gl-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
 libnvidia-gl-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 libnvidia-gl-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 i386
-libnvidia-gl/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
-libnvidia-gl/tuxedo,now 2:580.178.04-1tux1 i386 [installed,automatic]
+libnvidia-gl/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
+libnvidia-gl/tuxedo,now 2:620.70.06-0tux2 i386 [installed,automatic]
 libnvidia-ml-dev/resolute 12.4.127~12.4.1-8 amd64
 libnvidia-nscq-535/resolute 580.126.20-0ubuntu3 amd64
 libnvidia-nscq-570/resolute 580.126.20-0ubuntu3 amd64
@@ -40917,7 +40917,7 @@ libopenvdb10.0t64/resolute 10.0.1-3 amd64
 libopenvlbi-dev/resolute 3.0.2-3 amd64
 libopenvlbi-doc/resolute,resolute 3.0.2-3 all
 libopenvlbi3t64/resolute 3.0.2-3 amd64
-libopenvr-api2/resolute 2.12.1~ds1-1 amd64
+libopenvr-api2/resolute,now 2.12.1~ds1-1 amd64 [installed,automatic]
 libopenvr-dev/resolute 2.12.1~ds1-1 amd64
 libopenwsman-dev/resolute 2.6.5-0ubuntu16 amd64
 libopenwsman1/resolute,resolute 2.6.5-0ubuntu16 all
@@ -41290,7 +41290,7 @@ libpam-ssh-agent-auth/resolute 0.10.3-11build1 amd64
 libpam-ssh/resolute 2.3+ds-9build1 amd64
 libpam-sss/resolute-updates,now 2.12.0-1ubuntu5.5 amd64 [installed,automatic]
 libpam-sss/resolute-updates 2.12.0-1ubuntu5.5 i386
-libpam-systemd/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+libpam-systemd/resolute-updates,now 259.9-0ubuntu0.1 amd64 [installed,automatic]
 libpam-systemd/resolute-updates 259.9-0ubuntu0.1 i386
 libpam-tmpdir/resolute 0.11build1 amd64
 libpam-u2f/resolute,now 1.4.0-3build1 amd64 [installed]
@@ -41487,12 +41487,12 @@ libpbkdf-ocaml/resolute 2.0.0-1build18 amd64
 libpbkdf2-tiny-perl/resolute,resolute 0.005-4 all
 libpbseq-dev/resolute 5.3.5+dfsg-11 amd64
 libpbseq/resolute 5.3.5+dfsg-11 amd64
-libpcap-dev/resolute-updates,resolute-security 1.10.6-1ubuntu1.1 amd64
-libpcap-dev/resolute-updates,resolute-security 1.10.6-1ubuntu1.1 i386
-libpcap0.8-dev/resolute-updates,resolute-security 1.10.6-1ubuntu1.1 amd64
-libpcap0.8-dev/resolute-updates,resolute-security 1.10.6-1ubuntu1.1 i386
-libpcap0.8t64/resolute-updates,resolute-security,now 1.10.6-1ubuntu1.1 amd64 [installed,automatic]
-libpcap0.8t64/resolute-updates,resolute-security 1.10.6-1ubuntu1.1 i386
+libpcap-dev/resolute-security 1.10.6-1ubuntu1.2 amd64
+libpcap-dev/resolute-security 1.10.6-1ubuntu1.2 i386
+libpcap0.8-dev/resolute-security 1.10.6-1ubuntu1.2 amd64
+libpcap0.8-dev/resolute-security 1.10.6-1ubuntu1.2 i386
+libpcap0.8t64/resolute-security,now 1.10.6-1ubuntu1.2 amd64 [installed,automatic]
+libpcap0.8t64/resolute-security 1.10.6-1ubuntu1.2 i386
 libpcaudio-dev/resolute 1.3-1build1 amd64
 libpcaudio-dev/resolute 1.3-1build1 i386
 libpcaudio0/resolute,now 1.3-1build1 amd64 [installed,automatic]
@@ -47881,25 +47881,25 @@ libsanlock-dev/resolute 4.2.0-1build1 amd64
 libsanlock-dev/resolute 4.2.0-1build1 i386
 libsanlock1/resolute 4.2.0-1build1 amd64
 libsanlock1/resolute 4.2.0-1build1 i386
-libsasl2-2/resolute,now 2.1.28+dfsg1-9ubuntu3 amd64 [installed,automatic]
-libsasl2-2/resolute,now 2.1.28+dfsg1-9ubuntu3 i386 [installed,automatic]
-libsasl2-dev/resolute 2.1.28+dfsg1-9ubuntu3 amd64
-libsasl2-dev/resolute 2.1.28+dfsg1-9ubuntu3 i386
-libsasl2-modules-db/resolute,now 2.1.28+dfsg1-9ubuntu3 amd64 [installed,automatic]
-libsasl2-modules-db/resolute,now 2.1.28+dfsg1-9ubuntu3 i386 [installed,automatic]
-libsasl2-modules-gssapi-heimdal/resolute 2.1.28+dfsg1-9ubuntu3 amd64
-libsasl2-modules-gssapi-heimdal/resolute 2.1.28+dfsg1-9ubuntu3 i386
-libsasl2-modules-gssapi-mit/resolute,now 2.1.28+dfsg1-9ubuntu3 amd64 [installed,automatic]
-libsasl2-modules-gssapi-mit/resolute 2.1.28+dfsg1-9ubuntu3 i386
+libsasl2-2/resolute-security 2.1.28+dfsg1-9ubuntu3.1 amd64 [upgradable from: 2.1.28+dfsg1-9ubuntu3]
+libsasl2-2/resolute-security 2.1.28+dfsg1-9ubuntu3.1 i386 [upgradable from: 2.1.28+dfsg1-9ubuntu3]
+libsasl2-dev/resolute-security 2.1.28+dfsg1-9ubuntu3.1 amd64
+libsasl2-dev/resolute-security 2.1.28+dfsg1-9ubuntu3.1 i386
+libsasl2-modules-db/resolute-security 2.1.28+dfsg1-9ubuntu3.1 amd64 [upgradable from: 2.1.28+dfsg1-9ubuntu3]
+libsasl2-modules-db/resolute-security 2.1.28+dfsg1-9ubuntu3.1 i386 [upgradable from: 2.1.28+dfsg1-9ubuntu3]
+libsasl2-modules-gssapi-heimdal/resolute-security 2.1.28+dfsg1-9ubuntu3.1 amd64
+libsasl2-modules-gssapi-heimdal/resolute-security 2.1.28+dfsg1-9ubuntu3.1 i386
+libsasl2-modules-gssapi-mit/resolute-security 2.1.28+dfsg1-9ubuntu3.1 amd64 [upgradable from: 2.1.28+dfsg1-9ubuntu3]
+libsasl2-modules-gssapi-mit/resolute-security 2.1.28+dfsg1-9ubuntu3.1 i386
 libsasl2-modules-kdexoauth2/resolute 25.12.3-0ubuntu1 amd64
-libsasl2-modules-ldap/resolute 2.1.28+dfsg1-9ubuntu3 amd64
-libsasl2-modules-ldap/resolute 2.1.28+dfsg1-9ubuntu3 i386
-libsasl2-modules-otp/resolute 2.1.28+dfsg1-9ubuntu3 amd64
-libsasl2-modules-otp/resolute 2.1.28+dfsg1-9ubuntu3 i386
-libsasl2-modules-sql/resolute 2.1.28+dfsg1-9ubuntu3 amd64
-libsasl2-modules-sql/resolute 2.1.28+dfsg1-9ubuntu3 i386
-libsasl2-modules/resolute,now 2.1.28+dfsg1-9ubuntu3 amd64 [installed,automatic]
-libsasl2-modules/resolute,now 2.1.28+dfsg1-9ubuntu3 i386 [installed,automatic]
+libsasl2-modules-ldap/resolute-security 2.1.28+dfsg1-9ubuntu3.1 amd64
+libsasl2-modules-ldap/resolute-security 2.1.28+dfsg1-9ubuntu3.1 i386
+libsasl2-modules-otp/resolute-security 2.1.28+dfsg1-9ubuntu3.1 amd64
+libsasl2-modules-otp/resolute-security 2.1.28+dfsg1-9ubuntu3.1 i386
+libsasl2-modules-sql/resolute-security 2.1.28+dfsg1-9ubuntu3.1 amd64
+libsasl2-modules-sql/resolute-security 2.1.28+dfsg1-9ubuntu3.1 i386
+libsasl2-modules/resolute-security 2.1.28+dfsg1-9ubuntu3.1 amd64 [upgradable from: 2.1.28+dfsg1-9ubuntu3]
+libsasl2-modules/resolute-security 2.1.28+dfsg1-9ubuntu3.1 i386 [upgradable from: 2.1.28+dfsg1-9ubuntu3]
 libsass-dev/resolute 3.6.6-0ubuntu3 amd64
 libsass-dev/resolute 3.6.6-0ubuntu3 i386
 libsass1/resolute 3.6.6-0ubuntu3 amd64
@@ -48136,7 +48136,7 @@ libsearpc-dev/resolute 3.3.0+really3.3+git20250524.d799dff-1 amd64
 libsearpc1t64/resolute 3.3.0+really3.3+git20250524.d799dff-1 amd64
 libseat-dev/resolute 0.9.2-2 amd64
 libseat-dev/resolute 0.9.2-2 i386
-libseat1/resolute 0.9.2-2 amd64
+libseat1/resolute,now 0.9.2-2 amd64 [installed,automatic]
 libseat1/resolute 0.9.2-2 i386
 libseccomp-dev/resolute,now 2.6.0-2ubuntu5 amd64 [installed,automatic]
 libseccomp-dev/resolute 2.6.0-2ubuntu5 i386
@@ -48258,12 +48258,12 @@ libsfml-graphics3.0/resolute 3.0.2+dfsg-2 amd64
 libsfml-network3.0/resolute 3.0.2+dfsg-2 amd64
 libsfml-system3.0/resolute 3.0.2+dfsg-2 amd64
 libsfml-window3.0/resolute 3.0.2+dfsg-2 amd64
-libsframe-dev/resolute 2.46-3ubuntu2 amd64
-libsframe-dev/resolute 2.46-3ubuntu2 i386
-libsframe3-dbg/resolute 2.46-3ubuntu2 amd64
-libsframe3-dbg/resolute 2.46-3ubuntu2 i386
-libsframe3/resolute,now 2.46-3ubuntu2 amd64 [installed,automatic]
-libsframe3/resolute 2.46-3ubuntu2 i386
+libsframe-dev/resolute-security 2.46-3ubuntu2.1 amd64
+libsframe-dev/resolute-security 2.46-3ubuntu2.1 i386
+libsframe3-dbg/resolute-security 2.46-3ubuntu2.1 amd64
+libsframe3-dbg/resolute-security 2.46-3ubuntu2.1 i386
+libsframe3/resolute-security,now 2.46-3ubuntu2.1 amd64 [installed,automatic]
+libsframe3/resolute-security 2.46-3ubuntu2.1 i386
 libsfst-dev/resolute 1.7.0-1build1 amd64
 libsfst1/resolute 1.7.0-1build1 amd64
 libsgml-dtdparse-perl/resolute,resolute 2.00-3build1 all
@@ -48467,14 +48467,14 @@ libslang-glslang/resolute 2026.1.1+ds-0ubuntu1 amd64
 libslang-reflection-test-tool-module/resolute 2026.1.1+ds-0ubuntu1 amd64
 libslang-rt-dev/resolute 2026.1.1+ds-0ubuntu1 amd64
 libslang-rt0/resolute 2026.1.1+ds-0ubuntu1 amd64
-libslang2-dev/resolute 2.3.3-5build1 amd64
-libslang2-dev/resolute 2.3.3-5build1 i386
-libslang2-modules/resolute 2.3.3-5build1 amd64
-libslang2-modules/resolute 2.3.3-5build1 i386
-libslang2-pic/resolute 2.3.3-5build1 amd64
-libslang2-pic/resolute 2.3.3-5build1 i386
-libslang2/resolute,now 2.3.3-5build1 amd64 [installed,automatic]
-libslang2/resolute 2.3.3-5build1 i386
+libslang2-dev/resolute-security 2.3.3-5ubuntu0.1 amd64
+libslang2-dev/resolute-security 2.3.3-5ubuntu0.1 i386
+libslang2-modules/resolute-security 2.3.3-5ubuntu0.1 amd64
+libslang2-modules/resolute-security 2.3.3-5ubuntu0.1 i386
+libslang2-pic/resolute-security 2.3.3-5ubuntu0.1 amd64
+libslang2-pic/resolute-security 2.3.3-5ubuntu0.1 i386
+libslang2/resolute-security 2.3.3-5ubuntu0.1 amd64 [upgradable from: 2.3.3-5build1]
+libslang2/resolute-security 2.3.3-5ubuntu0.1 i386
 libsleef-dev/resolute 3.7-0ubuntu3 amd64
 libsleef3/resolute 3.7-0ubuntu3 amd64
 libslepc-complex-dev/resolute 3.24.2+dfsg1-1 amd64
@@ -48587,10 +48587,10 @@ libsnappy-java/resolute,resolute 1.1.10.8-1 all
 libsnappy-jni/resolute 1.1.10.8-1 amd64
 libsnappy1v5/resolute,now 1.2.2-2 amd64 [installed,automatic]
 libsnappy1v5/resolute,now 1.2.2-2 i386 [installed,automatic]
-libsndfile1-dev/resolute 1.2.2-4 amd64
-libsndfile1-dev/resolute 1.2.2-4 i386
-libsndfile1/resolute,now 1.2.2-4 amd64 [installed,automatic]
-libsndfile1/resolute,now 1.2.2-4 i386 [installed,automatic]
+libsndfile1-dev/resolute-security 1.2.2-4ubuntu0.26.04.1 amd64
+libsndfile1-dev/resolute-security 1.2.2-4ubuntu0.26.04.1 i386
+libsndfile1/resolute-security 1.2.2-4ubuntu0.26.04.1 amd64 [upgradable from: 1.2.2-4]
+libsndfile1/resolute-security 1.2.2-4ubuntu0.26.04.1 i386 [upgradable from: 1.2.2-4]
 libsndifsdl2-dev/resolute 0.8.3-2build1 amd64
 libsndio-dev/resolute 1.10.0-0.2 amd64
 libsndio-dev/resolute 1.10.0-0.2 i386
@@ -48825,12 +48825,12 @@ libspeechd-module0/resolute,now 0.12.1-2ubuntu1 amd64 [installed,automatic]
 libspeechd-module0/resolute 0.12.1-2ubuntu1 i386
 libspeechd2/resolute,now 0.12.1-2ubuntu1 amd64 [installed,automatic]
 libspeechd2/resolute 0.12.1-2ubuntu1 i386
-libspeex-dev/resolute 1.2.1-3build1 amd64
-libspeex-dev/resolute 1.2.1-3build1 i386
+libspeex-dev/resolute-security 1.2.1-3ubuntu0.26.04.1 amd64
+libspeex-dev/resolute-security 1.2.1-3ubuntu0.26.04.1 i386
 libspeex-ocaml-dev/resolute 1.0.0-1build5 amd64
 libspeex-ocaml/resolute 1.0.0-1build5 amd64
-libspeex1/resolute,now 1.2.1-3build1 amd64 [installed,automatic]
-libspeex1/resolute,now 1.2.1-3build1 i386 [installed,automatic]
+libspeex1/resolute-security,now 1.2.1-3ubuntu0.26.04.1 amd64 [installed,automatic]
+libspeex1/resolute-security,now 1.2.1-3ubuntu0.26.04.1 i386 [installed,automatic]
 libspeexdsp-dev/resolute 1.2.1-3build1 amd64
 libspeexdsp-dev/resolute 1.2.1-3build1 i386
 libspeexdsp1/resolute,now 1.2.1-3build1 amd64 [installed,automatic]
@@ -48933,14 +48933,14 @@ libsqlcipher-dev/resolute 4.13.0-1 amd64
 libsqlcipher2/resolute 4.13.0-1 amd64
 libsqlclient-dev/resolute 1.9.0-6build1 amd64
 libsqlclient1.9/resolute 1.9.0-6build1 amd64
-libsqlite3-0/resolute-updates,resolute-security,now 3.46.1-9ubuntu0.3 amd64 [installed,automatic]
-libsqlite3-0/resolute-updates,resolute-security,now 3.46.1-9ubuntu0.3 i386 [installed,automatic]
-libsqlite3-dev/resolute-updates,resolute-security,now 3.46.1-9ubuntu0.3 amd64 [installed]
-libsqlite3-dev/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 i386
-libsqlite3-ext-csv/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 amd64
-libsqlite3-ext-csv/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 i386
-libsqlite3-ext-icu/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 amd64
-libsqlite3-ext-icu/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 i386
+libsqlite3-0/resolute-security,now 3.46.1-9ubuntu0.5 amd64 [installed,automatic]
+libsqlite3-0/resolute-security,now 3.46.1-9ubuntu0.5 i386 [installed,automatic]
+libsqlite3-dev/resolute-security,now 3.46.1-9ubuntu0.5 amd64 [installed]
+libsqlite3-dev/resolute-security 3.46.1-9ubuntu0.5 i386
+libsqlite3-ext-csv/resolute-security 3.46.1-9ubuntu0.5 amd64
+libsqlite3-ext-csv/resolute-security 3.46.1-9ubuntu0.5 i386
+libsqlite3-ext-icu/resolute-security 3.46.1-9ubuntu0.5 amd64
+libsqlite3-ext-icu/resolute-security 3.46.1-9ubuntu0.5 i386
 libsqlite3-mod-blobtoxy/resolute 0.99991-5 amd64
 libsqlite3-mod-ceph-dev/resolute-updates,resolute-security 20.2.0-0ubuntu2.1 amd64
 libsqlite3-mod-ceph/resolute-updates,resolute-security 20.2.0-0ubuntu2.1 amd64
@@ -48953,8 +48953,8 @@ libsqlite3-mod-xpath/resolute 0.99991-5 amd64
 libsqlite3-mod-zipfile/resolute 0.99991-5 amd64
 libsqlite3-ocaml-dev/resolute 5.3.1-1build3 amd64
 libsqlite3-ocaml/resolute 5.3.1-1build3 amd64
-libsqlite3-tcl/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 amd64
-libsqlite3-tcl/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 i386
+libsqlite3-tcl/resolute-security 3.46.1-9ubuntu0.5 amd64
+libsqlite3-tcl/resolute-security 3.46.1-9ubuntu0.5 i386
 libsqlitecpp-dev/resolute 3.3.3-3 amd64
 libsqliteodbc/resolute 0.99991-5 amd64
 libsqljet-java-doc/resolute,resolute 1.1.10-2build1 all
@@ -49874,12 +49874,12 @@ libsystem-sub-perl/resolute,resolute 0.162800-4 all
 libsystemc-dev/resolute 3.0.2-1 amd64
 libsystemc-doc/resolute,resolute 3.0.2-1 all
 libsystemc/resolute 3.0.2-1 amd64
-libsystemd-dev/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+libsystemd-dev/resolute-updates,now 259.9-0ubuntu0.1 amd64 [installed,automatic]
 libsystemd-dev/resolute-updates 259.9-0ubuntu0.1 i386
-libsystemd-shared/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+libsystemd-shared/resolute-updates,now 259.9-0ubuntu0.1 amd64 [installed,automatic]
 libsystemd-shared/resolute-updates 259.9-0ubuntu0.1 i386
-libsystemd0/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
-libsystemd0/resolute-updates 259.9-0ubuntu0.1 i386 [upgradable from: 259.5-0ubuntu3.4]
+libsystemd0/resolute-updates,now 259.9-0ubuntu0.1 amd64 [installed,automatic]
+libsystemd0/resolute-updates,now 259.9-0ubuntu0.1 i386 [installed,automatic]
 libsz2/resolute 1.1.5-1 amd64
 libsz2/resolute 1.1.5-1 i386
 libt-digest-java-doc/resolute,resolute 1:3.0-3build1 all
@@ -50591,19 +50591,19 @@ libtie-refhash-weak-perl/resolute,resolute 0.09-2.1 all
 libtie-shadowhash-perl/resolute,resolute 2.01-1 all
 libtie-simple-perl/resolute,resolute 1.04-4 all
 libtie-toobject-perl/resolute,resolute 0.03-6 all
-libtiff-dev/resolute-updates,resolute-security 4.7.0-3ubuntu5 amd64
-libtiff-dev/resolute-updates,resolute-security 4.7.0-3ubuntu5 i386
-libtiff-doc/resolute-updates,resolute-updates,resolute-security,resolute-security 4.7.0-3ubuntu5 all
-libtiff-opengl/resolute-updates,resolute-security 4.7.0-3ubuntu5 amd64
-libtiff-opengl/resolute-updates,resolute-security 4.7.0-3ubuntu5 i386
-libtiff-tools/resolute-updates,resolute-security 4.7.0-3ubuntu5 amd64
-libtiff-tools/resolute-updates,resolute-security 4.7.0-3ubuntu5 i386
-libtiff5-dev/resolute-updates,resolute-security 4.7.0-3ubuntu5 amd64
-libtiff5-dev/resolute-updates,resolute-security 4.7.0-3ubuntu5 i386
-libtiff6/resolute-updates,resolute-security,now 4.7.0-3ubuntu5 amd64 [installed,automatic]
-libtiff6/resolute-updates,resolute-security 4.7.0-3ubuntu5 i386
-libtiffxx6/resolute-updates,resolute-security 4.7.0-3ubuntu5 amd64
-libtiffxx6/resolute-updates,resolute-security 4.7.0-3ubuntu5 i386
+libtiff-dev/resolute-security 4.7.0-3ubuntu5.1 amd64
+libtiff-dev/resolute-security 4.7.0-3ubuntu5.1 i386
+libtiff-doc/resolute-security,resolute-security 4.7.0-3ubuntu5.1 all
+libtiff-opengl/resolute-security 4.7.0-3ubuntu5.1 amd64
+libtiff-opengl/resolute-security 4.7.0-3ubuntu5.1 i386
+libtiff-tools/resolute-security 4.7.0-3ubuntu5.1 amd64
+libtiff-tools/resolute-security 4.7.0-3ubuntu5.1 i386
+libtiff5-dev/resolute-security 4.7.0-3ubuntu5.1 amd64
+libtiff5-dev/resolute-security 4.7.0-3ubuntu5.1 i386
+libtiff6/resolute-security,now 4.7.0-3ubuntu5.1 amd64 [installed,automatic]
+libtiff6/resolute-security 4.7.0-3ubuntu5.1 i386
+libtiffxx6/resolute-security 4.7.0-3ubuntu5.1 amd64
+libtiffxx6/resolute-security 4.7.0-3ubuntu5.1 i386
 libtifiles-dev/resolute 1.1.8~git20240415.7c4858d-1build1 amd64
 libtifiles2-11/resolute 1.1.8~git20240415.7c4858d-1build1 amd64
 libtigris-clojure/resolute,resolute 0.1.2-2build2 all
@@ -51113,8 +51113,8 @@ libucx0/resolute 1.20.0+ds-4ubuntu2 amd64
 libudev-dev/resolute-updates 259.9-0ubuntu0.1 amd64
 libudev-dev/resolute-updates 259.9-0ubuntu0.1 i386
 libudev0/resolute 200-1build1 amd64
-libudev1/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
-libudev1/resolute-updates 259.9-0ubuntu0.1 i386 [upgradable from: 259.5-0ubuntu3.4]
+libudev1/resolute-updates,now 259.9-0ubuntu0.1 amd64 [installed,automatic]
+libudev1/resolute-updates,now 259.9-0ubuntu0.1 i386 [installed,automatic]
 libudf-dev/resolute 2.2.0-4build1 amd64
 libudf-dev/resolute 2.2.0-4build1 i386
 libudf0t64/resolute 2.2.0-4build1 amd64
@@ -52199,7 +52199,7 @@ libwiringpi-dev/resolute 2.50-0ubuntu4 amd64
 libwiringpi2/resolute 2.50-0ubuntu4 amd64
 libwlroots-0.19-dev/resolute 0.19.2-1 amd64
 libwlroots-0.19-examples/resolute 0.19.2-1 amd64
-libwlroots-0.19/resolute 0.19.2-1 amd64
+libwlroots-0.19/resolute,now 0.19.2-1 amd64 [installed,automatic]
 libwmaker-dev/resolute 0.96.0-5 amd64
 libwmaker1/resolute 0.96.0-5 amd64
 libwmf-0.2-7-gtk/resolute,now 0.2.14-1 amd64 [installed,automatic]
@@ -52722,10 +52722,10 @@ libxcb-dri3-0/resolute,now 1.17.0-2ubuntu1 i386 [installed,automatic]
 libxcb-dri3-dev/resolute 1.17.0-2ubuntu1 amd64
 libxcb-dri3-dev/resolute 1.17.0-2ubuntu1 i386
 libxcb-errors-dev/resolute 1.0.1-4build1 amd64
-libxcb-errors0/resolute 1.0.1-4build1 amd64
+libxcb-errors0/resolute,now 1.0.1-4build1 amd64 [installed,automatic]
 libxcb-ewmh-dev/resolute 0.4.2-1build1 amd64
 libxcb-ewmh-dev/resolute 0.4.2-1build1 i386
-libxcb-ewmh2/resolute 0.4.2-1build1 amd64
+libxcb-ewmh2/resolute,now 0.4.2-1build1 amd64 [installed,automatic]
 libxcb-ewmh2/resolute 0.4.2-1build1 i386
 libxcb-glx0-dev/resolute 1.17.0-2ubuntu1 amd64
 libxcb-glx0-dev/resolute 1.17.0-2ubuntu1 i386
@@ -52947,10 +52947,10 @@ libxgboost0/resolute 3.0.4-1build1 amd64
 libxgks-dev/resolute 2.6.1+dfsg.2-19ubuntu2 amd64
 libxgks2-data/resolute,resolute 2.6.1+dfsg.2-19ubuntu2 all
 libxgks2t64/resolute 2.6.1+dfsg.2-19ubuntu2 amd64
-libxi-dev/resolute,now 2:1.8.2-2 amd64 [installed,automatic]
-libxi-dev/resolute 2:1.8.2-2 i386
-libxi6/resolute,now 2:1.8.2-2 amd64 [installed,automatic]
-libxi6/resolute,now 2:1.8.2-2 i386 [installed,automatic]
+libxi-dev/resolute-security,now 2:1.8.2-2ubuntu0.26.04.1 amd64 [installed,automatic]
+libxi-dev/resolute-security 2:1.8.2-2ubuntu0.26.04.1 i386
+libxi6/resolute-security,now 2:1.8.2-2ubuntu0.26.04.1 amd64 [installed,automatic]
+libxi6/resolute-security,now 2:1.8.2-2ubuntu0.26.04.1 i386 [installed,automatic]
 libxine2-all-plugins/resolute,resolute 1.2.13+hg20251029-2 all
 libxine2-bin/resolute 1.2.13+hg20251029-2 amd64
 libxine2-console/resolute 1.2.13+hg20251029-2 amd64
@@ -53272,10 +53272,10 @@ libxrdssilib2t64/resolute 5.9.1-3build1 amd64
 libxrdssishmap2t64/resolute 5.9.1-3build1 amd64
 libxrdutils3t64/resolute 5.9.1-3build1 amd64
 libxrdxml3t64/resolute 5.9.1-3build1 amd64
-libxrender-dev/resolute,now 1:0.9.12-1build1 amd64 [installed,automatic]
-libxrender-dev/resolute 1:0.9.12-1build1 i386
-libxrender1/resolute,now 1:0.9.12-1build1 amd64 [installed,automatic]
-libxrender1/resolute,now 1:0.9.12-1build1 i386 [installed,automatic]
+libxrender-dev/resolute-security,now 1:0.9.12-1ubuntu0.26.04.1 amd64 [installed,automatic]
+libxrender-dev/resolute-security 1:0.9.12-1ubuntu0.26.04.1 i386
+libxrender1/resolute-security,now 1:0.9.12-1ubuntu0.26.04.1 amd64 [installed,automatic]
+libxrender1/resolute-security,now 1:0.9.12-1ubuntu0.26.04.1 i386 [installed,automatic]
 libxres-dev/resolute,now 2:1.2.1-1build2 amd64 [installed,automatic]
 libxres-dev/resolute 2:1.2.1-1build2 i386
 libxres1/resolute,now 2:1.2.1-1build2 amd64 [installed,automatic]
@@ -53986,6 +53986,7 @@ linux-buildinfo-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
 linux-buildinfo-7.0.0-111034-tuxedo/tuxedo 7.0.0-111034.34tux1 amd64
 linux-buildinfo-7.0.0-113038-tuxedo/tuxedo 7.0.0-113038.38tux1 amd64
 linux-buildinfo-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
+linux-buildinfo-7.0.0-114044-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64
 linux-buildinfo-7.0.0-14-generic/resolute 7.0.0-14.14 amd64
 linux-buildinfo-7.0.0-14-realtime/resolute 7.0.0-14.14.1 amd64
 linux-buildinfo-7.0.0-15-generic/resolute-updates,resolute-security 7.0.0-15.15 amd64
@@ -54047,6 +54048,7 @@ linux-cloud-tools-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
 linux-cloud-tools-7.0.0-111034-tuxedo/tuxedo 7.0.0-111034.34tux1 amd64
 linux-cloud-tools-7.0.0-113038-tuxedo/tuxedo 7.0.0-113038.38tux1 amd64
 linux-cloud-tools-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
+linux-cloud-tools-7.0.0-114044-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64
 linux-cloud-tools-7.0.0-14-generic/resolute 7.0.0-14.14 amd64
 linux-cloud-tools-7.0.0-14-realtime/resolute 7.0.0-14.14.1 amd64
 linux-cloud-tools-7.0.0-14/resolute 7.0.0-14.14 amd64
@@ -54101,7 +54103,7 @@ linux-cloud-tools-realtime-7.0/resolute-security 7.0.0-44.44.1 amd64
 linux-cloud-tools-realtime-hwe-26.04-edge/resolute-security 7.0.0-44.44.1 amd64
 linux-cloud-tools-realtime-hwe-26.04/resolute-security 7.0.0-44.44.1 amd64
 linux-cloud-tools-realtime/resolute-security 7.0.0-44.44.1 amd64
-linux-cloud-tools-tuxedo-26.04/tuxedo 7.0.0-113043.43tux1 amd64
+linux-cloud-tools-tuxedo-26.04/tuxedo 7.0.0-114044.44tux1 amd64
 linux-cloud-tools-virtual-7.0/resolute-security 7.0.0-44.44 amd64
 linux-cloud-tools-virtual-hwe-24.04-edge/resolute-security 7.0.0-44.44 amd64
 linux-cloud-tools-virtual-hwe-24.04/resolute-security 7.0.0-44.44 amd64
@@ -54288,6 +54290,7 @@ linux-headers-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
 linux-headers-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,automatic]
 linux-headers-7.0.0-113038-tuxedo/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-headers-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
+linux-headers-7.0.0-114044-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64
 linux-headers-7.0.0-14-generic/resolute 7.0.0-14.14 amd64
 linux-headers-7.0.0-14-realtime/resolute 7.0.0-14.14.1 amd64
 linux-headers-7.0.0-14/resolute,resolute 7.0.0-14.14 all
@@ -54376,7 +54379,7 @@ linux-headers-realtime-7.0/resolute-security 7.0.0-44.44.1 amd64
 linux-headers-realtime-hwe-26.04-edge/resolute-security 7.0.0-44.44.1 amd64
 linux-headers-realtime-hwe-26.04/resolute-security 7.0.0-44.44.1 amd64
 linux-headers-realtime/resolute-security 7.0.0-44.44.1 amd64
-linux-headers-tuxedo-26.04/tuxedo 7.0.0-113043.43tux1 amd64 [upgradable from: 7.0.0-113038.38tux1]
+linux-headers-tuxedo-26.04/tuxedo 7.0.0-114044.44tux1 amd64 [upgradable from: 7.0.0-113038.38tux1]
 linux-headers-virtual-7.0/resolute-security 7.0.0-44.44 amd64
 linux-headers-virtual-hwe-24.04-edge/resolute-security 7.0.0-44.44 amd64
 linux-headers-virtual-hwe-24.04/resolute-security 7.0.0-44.44 amd64
@@ -54514,6 +54517,7 @@ linux-image-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
 linux-image-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,automatic]
 linux-image-7.0.0-113038-tuxedo/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-image-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
+linux-image-7.0.0-114044-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64
 linux-image-7.0.0-14-generic/resolute 7.0.0-14.14 amd64
 linux-image-7.0.0-14-realtime/resolute 7.0.0-14.14.1 amd64
 linux-image-7.0.0-15-generic/resolute-updates,resolute-security 7.0.0-15.15 amd64
@@ -54595,7 +54599,7 @@ linux-image-realtime-7.0/resolute-security 7.0.0-44.44.1 amd64
 linux-image-realtime-hwe-26.04-edge/resolute-security 7.0.0-44.44.1 amd64
 linux-image-realtime-hwe-26.04/resolute-security 7.0.0-44.44.1 amd64
 linux-image-realtime/resolute-security 7.0.0-44.44.1 amd64
-linux-image-tuxedo-26.04/tuxedo 7.0.0-113043.43tux1 amd64 [upgradable from: 7.0.0-113038.38tux1]
+linux-image-tuxedo-26.04/tuxedo 7.0.0-114044.44tux1 amd64 [upgradable from: 7.0.0-113038.38tux1]
 linux-image-uc-7.0.0-1002-gke/resolute-updates,resolute-security 7.0.0-1002.3 amd64
 linux-image-uc-7.0.0-1003-gcp/resolute 7.0.0-1003.3 amd64
 linux-image-uc-7.0.0-1003-gke/resolute-updates,resolute-security 7.0.0-1003.4 amd64
@@ -54822,6 +54826,7 @@ linux-image-unsigned-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
 linux-image-unsigned-7.0.0-111034-tuxedo/tuxedo 7.0.0-111034.34tux1 amd64
 linux-image-unsigned-7.0.0-113038-tuxedo/tuxedo 7.0.0-113038.38tux1 amd64
 linux-image-unsigned-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
+linux-image-unsigned-7.0.0-114044-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64
 linux-image-unsigned-7.0.0-14-generic/resolute 7.0.0-14.14 amd64
 linux-image-unsigned-7.0.0-14-realtime/resolute 7.0.0-14.14.1 amd64
 linux-image-unsigned-7.0.0-15-generic/resolute-updates,resolute-security 7.0.0-15.15 amd64
@@ -54870,6 +54875,7 @@ linux-lib-rust-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
 linux-lib-rust-7.0.0-111034-tuxedo/tuxedo 7.0.0-111034.34tux1 amd64
 linux-lib-rust-7.0.0-113038-tuxedo/tuxedo 7.0.0-113038.38tux1 amd64
 linux-lib-rust-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
+linux-lib-rust-7.0.0-114044-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64
 linux-lib-rust-7.0.0-14-generic/resolute 7.0.0-14.14 amd64
 linux-lib-rust-7.0.0-15-generic/resolute-updates,resolute-security 7.0.0-15.15 amd64
 linux-lib-rust-7.0.0-22-generic/resolute-updates,resolute-security 7.0.0-22.22 amd64
@@ -54901,7 +54907,7 @@ linux-libc-dev-s390x-cross/resolute,resolute 7.0.0-13.13cross1 all
 linux-libc-dev-sh4-cross/resolute,resolute 7.0.0-13.13cross1 all
 linux-libc-dev-sparc64-cross/resolute,resolute 7.0.0-13.13cross1 all
 linux-libc-dev-x32-cross/resolute,resolute 7.0.0-13.13cross1 all
-linux-libc-dev/resolute-security 7.0.0-44.44 amd64 [upgradable from: 7.0.0-43.43]
+linux-libc-dev/resolute-security,now 7.0.0-44.44 amd64 [installed,automatic]
 linux-libc-dev/resolute-security 7.0.0-44.44 i386
 linux-lowlatency-7.0/resolute-security 7.0.0-44.44 amd64
 linux-lowlatency-hwe-24.04-edge/resolute-security 7.0.0-44.44 amd64
@@ -55835,6 +55841,7 @@ linux-modules-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
 linux-modules-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,automatic]
 linux-modules-7.0.0-113038-tuxedo/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-modules-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
+linux-modules-7.0.0-114044-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64
 linux-modules-7.0.0-14-generic/resolute 7.0.0-14.14 amd64
 linux-modules-7.0.0-14-realtime/resolute 7.0.0-14.14.1 amd64
 linux-modules-7.0.0-15-generic/resolute-updates,resolute-security 7.0.0-15.15 amd64
@@ -59568,7 +59575,7 @@ linux-oracle-tools-7.0.0-1015/resolute-updates,resolute-security 7.0.0-1015.16 a
 linux-oracle-tools-7.0.0-1016/resolute-updates,resolute-security 7.0.0-1016.18 amd64
 linux-oracle-tools-7.0.0-1017/resolute-security 7.0.0-1017.21 amd64
 linux-oracle/resolute-security 7.0.0-1017.21 amd64
-linux-perf/resolute-security 7.0.0-44.44 amd64 [upgradable from: 7.0.0-43.43]
+linux-perf/resolute-security,now 7.0.0-44.44 amd64 [installed,automatic]
 linux-realtime-7.0/resolute-security 7.0.0-44.44.1 amd64
 linux-realtime-cloud-tools-7.0.0-14/resolute 7.0.0-14.14.1 amd64
 linux-realtime-cloud-tools-7.0.0-22/resolute-updates,resolute-security 7.0.0-22.22.1 amd64
@@ -59836,6 +59843,7 @@ linux-tools-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
 linux-tools-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,automatic]
 linux-tools-7.0.0-113038-tuxedo/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-tools-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
+linux-tools-7.0.0-114044-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64
 linux-tools-7.0.0-14-generic/resolute 7.0.0-14.14 amd64
 linux-tools-7.0.0-14-realtime/resolute 7.0.0-14.14.1 amd64
 linux-tools-7.0.0-14/resolute 7.0.0-14.14 amd64
@@ -59888,7 +59896,7 @@ linux-tools-azure-fde-lts-26.04/resolute-updates,resolute-security 7.0.0-1019.19
 linux-tools-azure-fde/resolute-updates,resolute-security 7.0.0-1019.19 amd64
 linux-tools-azure-lts-26.04/resolute-updates,resolute-security 7.0.0-1020.21 amd64
 linux-tools-azure/resolute-updates,resolute-security 7.0.0-1020.21 amd64
-linux-tools-common/resolute-security,resolute-security 7.0.0-44.44 all [upgradable from: 7.0.0-43.43]
+linux-tools-common/resolute-security,resolute-security,now 7.0.0-44.44 all [installed,automatic]
 linux-tools-gcp-7.0/resolute-security 7.0.0-1018.20 amd64
 linux-tools-gcp/resolute-security 7.0.0-1018.20 amd64
 linux-tools-generic-7.0/resolute-security 7.0.0-44.44 amd64
@@ -59926,7 +59934,7 @@ linux-tools-realtime-7.0/resolute-security 7.0.0-44.44.1 amd64
 linux-tools-realtime-hwe-26.04-edge/resolute-security 7.0.0-44.44.1 amd64
 linux-tools-realtime-hwe-26.04/resolute-security 7.0.0-44.44.1 amd64
 linux-tools-realtime/resolute-security 7.0.0-44.44.1 amd64
-linux-tools-tuxedo-26.04/tuxedo 7.0.0-113043.43tux1 amd64
+linux-tools-tuxedo-26.04/tuxedo 7.0.0-114044.44tux1 amd64
 linux-tools-virtual-7.0/resolute-security 7.0.0-44.44 amd64
 linux-tools-virtual-hwe-24.04-edge/resolute-security 7.0.0-44.44 amd64
 linux-tools-virtual-hwe-24.04/resolute-security 7.0.0-44.44 amd64
@@ -59935,7 +59943,7 @@ linux-tools-virtual-hwe-26.04/resolute-security 7.0.0-44.44 amd64
 linux-tools-virtual/resolute-security 7.0.0-44.44 amd64
 linux-tools-vmware-7.0/resolute-security 7.0.0-1007.7 amd64
 linux-tools-vmware/resolute-security 7.0.0-1007.7 amd64
-linux-tuxedo-26.04/tuxedo 7.0.0-113043.43tux1 amd64 [upgradable from: 7.0.0-113038.38tux1]
+linux-tuxedo-26.04/tuxedo 7.0.0-114044.44tux1 amd64 [upgradable from: 7.0.0-113038.38tux1]
 linux-tuxedo-7.0-26.04-cloud-tools-7.0.0-104022/tuxedo 7.0.0-104022.22tux1 amd64
 linux-tuxedo-7.0-26.04-cloud-tools-7.0.0-105027/tuxedo 7.0.0-105027.27tux1 amd64
 linux-tuxedo-7.0-26.04-cloud-tools-7.0.0-107027/tuxedo 7.0.0-107027.27tux1 amd64
@@ -59945,6 +59953,7 @@ linux-tuxedo-7.0-26.04-cloud-tools-7.0.0-111030/tuxedo 7.0.0-111030.30tux1 amd64
 linux-tuxedo-7.0-26.04-cloud-tools-7.0.0-111034/tuxedo 7.0.0-111034.34tux1 amd64
 linux-tuxedo-7.0-26.04-cloud-tools-7.0.0-113038/tuxedo 7.0.0-113038.38tux1 amd64
 linux-tuxedo-7.0-26.04-cloud-tools-7.0.0-113043/tuxedo 7.0.0-113043.43tux1 amd64
+linux-tuxedo-7.0-26.04-cloud-tools-7.0.0-114044/tuxedo 7.0.0-114044.44tux1 amd64
 linux-tuxedo-7.0-26.04-headers-7.0.0-104022/tuxedo,tuxedo 7.0.0-104022.22tux1 all
 linux-tuxedo-7.0-26.04-headers-7.0.0-105027/tuxedo,tuxedo 7.0.0-105027.27tux1 all
 linux-tuxedo-7.0-26.04-headers-7.0.0-107027/tuxedo,tuxedo 7.0.0-107027.27tux1 all
@@ -59954,6 +59963,7 @@ linux-tuxedo-7.0-26.04-headers-7.0.0-111030/tuxedo,tuxedo 7.0.0-111030.30tux1 al
 linux-tuxedo-7.0-26.04-headers-7.0.0-111034/tuxedo,tuxedo,now 7.0.0-111034.34tux1 all [installed,automatic]
 linux-tuxedo-7.0-26.04-headers-7.0.0-113038/tuxedo,tuxedo,now 7.0.0-113038.38tux1 all [installed,automatic]
 linux-tuxedo-7.0-26.04-headers-7.0.0-113043/tuxedo,tuxedo 7.0.0-113043.43tux1 all
+linux-tuxedo-7.0-26.04-headers-7.0.0-114044/tuxedo,tuxedo 7.0.0-114044.44tux1 all
 linux-tuxedo-7.0-26.04-tools-7.0.0-104022/tuxedo 7.0.0-104022.22tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-105027/tuxedo 7.0.0-105027.27tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-107027/tuxedo 7.0.0-107027.27tux1 amd64
@@ -59963,7 +59973,8 @@ linux-tuxedo-7.0-26.04-tools-7.0.0-111030/tuxedo 7.0.0-111030.30tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-111034/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,automatic]
 linux-tuxedo-7.0-26.04-tools-7.0.0-113038/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-tuxedo-7.0-26.04-tools-7.0.0-113043/tuxedo 7.0.0-113043.43tux1 amd64
-linux-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64 [upgradable from: 7.0.0-113038.38tux1]
+linux-tuxedo-7.0-26.04-tools-7.0.0-114044/tuxedo 7.0.0-114044.44tux1 amd64
+linux-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64 [upgradable from: 7.0.0-113043.43tux1]
 linux-virtual-7.0/resolute-security 7.0.0-44.44 amd64
 linux-virtual-hwe-24.04-edge/resolute-security 7.0.0-44.44 amd64
 linux-virtual-hwe-24.04/resolute-security 7.0.0-44.44 amd64
@@ -62319,11 +62330,11 @@ mustang-testdata/resolute,resolute 3.2.4-1build1 all
 mustang/resolute 3.2.4-1build1 amd64
 mutt-vc-query/resolute 005-4 amd64
 mutt-wizard/resolute,resolute 3.3.1-4build1 all
-mutt/resolute 2.2.13-1build2 amd64
+mutt/resolute-security 2.2.13-1+deb13u2build0.26.04.1 amd64
 muttdown/resolute,resolute 0.4.0-4 all
 mutter-18-tests/resolute-updates 50.1-0ubuntu2.5 amd64
-mutter-common-bin/resolute-updates 50.1-0ubuntu2.5 amd64 [upgradable from: 50.1-0ubuntu2.4]
-mutter-common/resolute-updates,resolute-updates 50.1-0ubuntu2.5 all [upgradable from: 50.1-0ubuntu2.4]
+mutter-common-bin/resolute-updates,now 50.1-0ubuntu2.5 amd64 [installed,automatic]
+mutter-common/resolute-updates,resolute-updates,now 50.1-0ubuntu2.5 all [installed,automatic]
 mutter-dev-bin/resolute-updates 50.1-0ubuntu2.5 amd64
 mutter/resolute-updates 50.1-0ubuntu2.5 amd64
 muttprint-manual/resolute,resolute 0.73-14 all
@@ -62729,14 +62740,14 @@ nettoe/resolute 1.5.1-3build1 amd64
 netwag-doc/resolute,resolute 5.39.0+dfsg-0.1build1 all
 netwag/resolute,resolute 5.39.0+dfsg-0.1build1 all
 network-manager-applet/resolute 1.36.0-4ubuntu1 amd64
-network-manager-config-connectivity-debian/resolute-updates,resolute-updates,resolute-security,resolute-security 1.54.3-2ubuntu3.1 all
-network-manager-config-connectivity-ubuntu/resolute-updates,resolute-updates,resolute-security,resolute-security,now 1.54.3-2ubuntu3.1 all [installed,automatic]
-network-manager-dev/resolute-updates,resolute-updates,resolute-security,resolute-security 1.54.3-2ubuntu3.1 all
+network-manager-config-connectivity-debian/resolute-security,resolute-security 1.54.3-2ubuntu3.2 all
+network-manager-config-connectivity-ubuntu/resolute-security,resolute-security,now 1.54.3-2ubuntu3.2 all [installed,automatic]
+network-manager-dev/resolute-security,resolute-security 1.54.3-2ubuntu3.2 all
 network-manager-gnome/resolute 1.36.0-4ubuntu1 amd64
 network-manager-iodine-gnome/resolute 1.2.0-3.4 amd64
 network-manager-iodine/resolute 1.2.0-3.4 amd64
 network-manager-iwd/resolute,resolute 3.10-1ubuntu1 all
-network-manager-l10n/resolute-updates,resolute-updates,resolute-security,resolute-security,now 1.54.3-2ubuntu3.1 all [installed,automatic]
+network-manager-l10n/resolute-security,resolute-security,now 1.54.3-2ubuntu3.2 all [installed,automatic]
 network-manager-l2tp-gnome/resolute 1.52.0-2 amd64
 network-manager-l2tp/resolute 1.52.0-2 amd64
 network-manager-openconnect-gnome/resolute 1.2.10-4.1 amd64
@@ -62752,7 +62763,7 @@ network-manager-sstp/resolute 1.3.2-1build6 amd64
 network-manager-strongswan/resolute 1.6.4-1 amd64
 network-manager-vpnc-gnome/resolute 1.4.0-3build1 amd64
 network-manager-vpnc/resolute 1.4.0-3build1 amd64
-network-manager/resolute-updates,resolute-security,now 1.54.3-2ubuntu3.1 amd64 [installed,automatic]
+network-manager/resolute-security,now 1.54.3-2ubuntu3.2 amd64 [installed,automatic]
 networkd-dispatcher/resolute,resolute,now 2.2.4-1.1ubuntu1 all [installed,automatic]
 networking-bagpipe-common/resolute,resolute 24.0.0-0ubuntu1 all
 networking-bgpvpn-common/resolute,resolute 24.0.0-0ubuntu2 all
@@ -64945,7 +64956,7 @@ nvidia-compute-utils-595/resolute-updates,resolute-security 595.99.02-0ubuntu0.2
 nvidia-compute-utils-610/resolute-updates,resolute-security 610.57.04-0ubuntu0.26.04.4 amd64
 nvidia-compute-utils-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 nvidia-compute-utils-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
-nvidia-compute-utils/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
+nvidia-compute-utils/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
 nvidia-cuda-dev/resolute 12.4.127~12.4.1-8 amd64
 nvidia-cuda-gdb/resolute 12.4.127~12.4.1-8 amd64
 nvidia-cuda-samples/resolute,resolute 12.5~dfsg-2 all
@@ -64987,8 +64998,8 @@ nvidia-dkms-615-open/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04
 nvidia-dkms-615-server-open/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 nvidia-dkms-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 nvidia-dkms-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
-nvidia-dkms-open/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
-nvidia-dkms/tuxedo 2:580.178.04-1tux1 amd64
+nvidia-dkms-open/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
+nvidia-dkms/tuxedo 2:620.70.06-0tux2 amd64
 nvidia-driver-535-open/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
 nvidia-driver-535-server-open/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
 nvidia-driver-535-server/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
@@ -65024,11 +65035,11 @@ nvidia-driver-615-server-open/resolute-updates,resolute-security 615.71.09-0ubun
 nvidia-driver-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 nvidia-driver-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 nvidia-driver-assistant/tuxedo,tuxedo,now 0.23tux7 all [installed]
-nvidia-driver-open/tuxedo,now 2:580.178.04-1tux1 amd64 [installed]
+nvidia-driver-open/tuxedo,now 2:620.70.06-0tux2 amd64 [installed]
 nvidia-driver-pinning-580/tuxedo,tuxedo 580-1tux1 all
 nvidia-driver-pinning-610/tuxedo,tuxedo 610-1tux1 all
 nvidia-driver-pinning-620/tuxedo,tuxedo 620-1tux1 all
-nvidia-driver/tuxedo 2:580.178.04-1tux1 amd64
+nvidia-driver/tuxedo 2:620.70.06-0tux2 amd64
 nvidia-fabricmanager-535/resolute 580.126.20-0ubuntu3 amd64
 nvidia-fabricmanager-570/resolute 580.126.20-0ubuntu3 amd64
 nvidia-fabricmanager-580/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
@@ -65063,7 +65074,7 @@ nvidia-firmware-610-610.43.02/resolute-updates,resolute-security 610.43.02-0ubun
 nvidia-firmware-610-610.57.04/resolute-updates,resolute-security 610.57.04-0ubuntu0.26.04.3 amd64
 nvidia-firmware-615-615.71.09/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 nvidia-firmware-615-server-615.71.09/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
-nvidia-firmware/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
+nvidia-firmware/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
 nvidia-fs-dkms/resolute 2.19.7~12.4.1-8 amd64
 nvidia-headless-535-open/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
 nvidia-headless-535-server-open/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
@@ -65133,10 +65144,10 @@ nvidia-headless-no-dkms-615-open/resolute-updates,resolute-security 615.71.09-0u
 nvidia-headless-no-dkms-615-server-open/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 nvidia-headless-no-dkms-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 nvidia-headless-no-dkms-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
-nvidia-headless-no-dkms-open/tuxedo 2:580.178.04-1tux1 amd64
-nvidia-headless-no-dkms/tuxedo 2:580.178.04-1tux1 amd64
-nvidia-headless-open/tuxedo 2:580.178.04-1tux1 amd64
-nvidia-headless/tuxedo 2:580.178.04-1tux1 amd64
+nvidia-headless-no-dkms-open/tuxedo 2:620.70.06-0tux2 amd64
+nvidia-headless-no-dkms/tuxedo 2:620.70.06-0tux2 amd64
+nvidia-headless-open/tuxedo 2:620.70.06-0tux2 amd64
+nvidia-headless/tuxedo 2:620.70.06-0tux2 amd64
 nvidia-imex-570/resolute 580.126.20-0ubuntu3 amd64
 nvidia-imex-580/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
 nvidia-imex-590/resolute 595.58.03-0ubuntu4 amd64
@@ -65159,7 +65170,7 @@ nvidia-kernel-common-595/resolute-updates,resolute-security 595.99.02-0ubuntu0.2
 nvidia-kernel-common-610/resolute-updates,resolute-security 610.57.04-0ubuntu0.26.04.4 amd64
 nvidia-kernel-common-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 nvidia-kernel-common-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
-nvidia-kernel-common/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
+nvidia-kernel-common/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
 nvidia-kernel-source-535-open/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
 nvidia-kernel-source-535-server-open/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
 nvidia-kernel-source-535-server/resolute-updates,resolute-security 580.178.04-0ubuntu0.26.04.1 amd64
@@ -65194,8 +65205,8 @@ nvidia-kernel-source-615-open/resolute-updates,resolute-security 615.71.09-0ubun
 nvidia-kernel-source-615-server-open/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 nvidia-kernel-source-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 nvidia-kernel-source-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
-nvidia-kernel-source-open/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
-nvidia-kernel-source/tuxedo 2:580.178.04-1tux1 amd64
+nvidia-kernel-source-open/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
+nvidia-kernel-source/tuxedo 2:620.70.06-0tux2 amd64
 nvidia-modprobe/resolute 570.133.07-1 amd64
 nvidia-opencl-dev/resolute 12.4.127~12.4.1-8 amd64
 nvidia-prime/resolute,resolute,now 0.8.17.2build1 all [installed,automatic]
@@ -65221,7 +65232,7 @@ nvidia-utils-595/resolute-updates,resolute-security 595.99.02-0ubuntu0.26.04.1 a
 nvidia-utils-610/resolute-updates,resolute-security 610.57.04-0ubuntu0.26.04.4 amd64
 nvidia-utils-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 nvidia-utils-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
-nvidia-utils/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
+nvidia-utils/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
 nvidia-vaapi-driver/resolute 0.0.14-1 amd64
 nvitop/resolute,resolute 1.5.2-1 all
 nvme-cli/resolute 2.16-1 amd64
@@ -66104,7 +66115,7 @@ oras/resolute 1.3.0-1 amd64
 orbital-eunuchs-sniper-data/resolute,resolute 1.30+svn20070601-6 all
 orbital-eunuchs-sniper/resolute 1.30+svn20070601-6 amd64
 orca-sops/resolute,resolute 1.0.2-4build1 all
-orca/resolute-updates,resolute-updates 50.3-0ubuntu0.1 all [upgradable from: 50.2-0ubuntu0.1]
+orca/resolute-updates,resolute-updates,now 50.3-0ubuntu0.1 all [installed,automatic]
 orchis-gtk-theme/resolute,resolute 2025-04-25+ds-0.1 all
 orchis-kde/resolute,resolute 2025-10-18-0ubuntu4 all
 org-mode-doc/resolute,resolute 9.7.36-1 all
@@ -68536,10 +68547,10 @@ protoc-gen-go/resolute 1.36.7-1 amd64
 protoc-gen-yarpc/resolute 0.0.1-2build2 amd64
 protoc-grpclib/resolute,resolute 0.4.9-1 all
 proton-caller/resolute 3.1.2-2 amd64
-proton-vpn-cli/unknown 1.1.1 all [upgradable from: 1.0.5]
-proton-vpn-daemon/unknown 0.14.2 all [upgradable from: 0.13.8]
+proton-vpn-cli/unknown 1.1.2 all [upgradable from: 1.1.1]
+proton-vpn-daemon/unknown 0.14.3 all [upgradable from: 0.14.2]
 proton-vpn-gnome-desktop/unknown,now 0.11.0 all [installed]
-proton-vpn-gtk-app/unknown 4.19.1 all [upgradable from: 4.18.8]
+proton-vpn-gtk-app/unknown 4.20.0 all [upgradable from: 4.19.1]
 protontricks/resolute,resolute 1.13.1+ds-1 all
 protonvpn-beta-release/unknown 1.0.10 all
 protonvpn-gui/unknown 1.12.0-1 all
@@ -69330,7 +69341,7 @@ python-jupyter-core-doc/resolute,resolute 5.9.1-1 all
 python-jupyter-events-doc/resolute,resolute 0.12.0-2 all
 python-jupyter-server-doc/resolute,resolute 2.17.0-1 all
 python-jupyter-sphinx-doc/resolute,resolute 0.5.3-3 all
-python-jwt-doc/resolute-security,resolute-security 2.10.1-4ubuntu1.4 all
+python-jwt-doc/resolute-security,resolute-security 2.10.1-4ubuntu1.5 all
 python-kafka-doc/resolute,resolute 2.0.2-11 all
 python-kajiki-doc/resolute,resolute 1.0.2-1 all
 python-keystoneauth1-doc/resolute,resolute 5.13.1-1ubuntu1 all
@@ -72137,7 +72148,7 @@ python3-jupytext/resolute,resolute 1.16.4+ds1-1build1 all
 python3-justbackoff/resolute,resolute 0.6.0-2build1 all
 python3-justnimbus/resolute,resolute 0.7.4-2 all
 python3-jwcrypto/resolute,resolute 1.5.6-1 all
-python3-jwt/resolute-security,resolute-security,now 2.10.1-4ubuntu1.4 all [installed,automatic]
+python3-jwt/resolute-security,resolute-security,now 2.10.1-4ubuntu1.5 all [installed,automatic]
 python3-kafka/resolute,resolute 2.0.2-11 all
 python3-kaitaistruct/resolute,resolute 0.11-1 all
 python3-kajiki/resolute,resolute 1.0.2-1 all
@@ -72839,7 +72850,7 @@ python3-nxtomo/resolute,resolute 3.0.1-1 all
 python3-nxtomomill/resolute,resolute 2.0.1-1build1 all
 python3-nyt-games/resolute,resolute 0.5.0-1 all
 python3-oauth2token/resolute,resolute 0.0.3-2build1 all
-python3-oauthlib/resolute-security,resolute-security 3.3.1-1ubuntu0.1 all [upgradable from: 3.3.1-1build1]
+python3-oauthlib/resolute-security,resolute-security,now 3.3.1-1ubuntu0.1 all [installed,automatic]
 python3-objgraph/resolute,resolute 3.6.2-1build1 all
 python3-observabilityclient/resolute,resolute 1.3.0-2 all
 python3-obsub/resolute,resolute 0.2.1-2build1 all
@@ -73321,8 +73332,8 @@ python3-proton-client/unknown 0.7.1-2 all
 python3-proton-core/unknown,now 0.7.4 all [installed,automatic]
 python3-proton-keyring-linux-secretservice/unknown 0.1.0 all
 python3-proton-keyring-linux/unknown,now 0.2.3 all [installed,automatic]
-python3-proton-vpn-api-core-dbgsym/unknown 6.1.2 amd64
-python3-proton-vpn-api-core/unknown 6.1.2 amd64 [upgradable from: 5.8.11]
+python3-proton-vpn-api-core-dbgsym/unknown 6.2.0 amd64
+python3-proton-vpn-api-core/unknown 6.2.0 amd64 [upgradable from: 6.1.2]
 python3-proton-vpn-connection/unknown 0.14.4 all
 python3-proton-vpn-gtk-app/resolute,resolute 4.15.2-1 all
 python3-proton-vpn-killswitch-network-manager-wireguard/unknown 0.2.1 all
@@ -78582,25 +78593,25 @@ rst2pdf/resolute,resolute 0.104-1 all
 rstat-client/resolute 4.0.1-12 amd64
 rstatd/resolute 4.0.1-12 amd64
 rstcheck/resolute,resolute 6.2.4+~1.2.1-1build1 all
-rsync/resolute-updates,resolute-security,now 3.4.1+ds1-7ubuntu0.3 amd64 [installed]
+rsync/resolute-security,now 3.5.2+ds1-2ubuntu0.26.04.1 amd64 [installed]
 rsyncrypto/resolute 1.14-1.2build4 amd64
-rsyslog-clickhouse/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-czmq/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-doc/resolute-updates,resolute-updates,resolute-security,resolute-security 8.2512.0-1ubuntu4.2 all
-rsyslog-docker/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-elasticsearch/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-gnutls/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-gssapi/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-hiredis/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-kafka/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-kubernetes/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-mongodb/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-mysql/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-openssl/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-pgsql/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-relp/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog-snmp/resolute-updates,resolute-security 8.2512.0-1ubuntu4.2 amd64
-rsyslog/resolute-updates,resolute-security,now 8.2512.0-1ubuntu4.2 amd64 [installed,automatic]
+rsyslog-clickhouse/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-czmq/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-doc/resolute-security,resolute-security 8.2512.0-1ubuntu4.3 all
+rsyslog-docker/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-elasticsearch/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-gnutls/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-gssapi/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-hiredis/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-kafka/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-kubernetes/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-mongodb/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-mysql/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-openssl/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-pgsql/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-relp/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog-snmp/resolute-security 8.2512.0-1ubuntu4.3 amd64
+rsyslog/resolute-security,now 8.2512.0-1ubuntu4.3 amd64 [installed,automatic]
 rt-app/resolute 1.0-1.2build1 amd64
 rt-tests/resolute 2.9-1ubuntu1 amd64
 rt4-apache2/resolute,resolute 4.4.7+dfsg-4syncable1 all
@@ -78637,7 +78648,7 @@ rtcw-common/resolute 1.51.c+dfsg1-8 amd64
 rtcw-server/resolute 1.51.c+dfsg1-8 amd64
 rtcw/resolute 1.51.c+dfsg1-8 amd64
 rtirq-init/resolute,resolute 20150216-3build1 all
-rtkit/resolute-updates 0.14-1ubuntu0.1 amd64 [upgradable from: 0.14-1]
+rtkit/resolute-updates,now 0.14-1ubuntu0.1 amd64 [installed,automatic]
 rtklib-doc/resolute,resolute 2.4.3.b34+dfsg-1build3 all
 rtklib-qt/resolute 2.4.3.b34+dfsg-1build3 amd64
 rtklib/resolute 2.4.3.b34+dfsg-1build3 amd64
@@ -80185,8 +80196,8 @@ sarg/resolute 2.4.0-4build1 amd64
 sarsen/resolute,resolute 0.9.5+ds-1 all
 sasa/resolute 0.4-2 amd64
 sash/resolute 3.8-7build1 amd64
-sasl2-bin/resolute 2.1.28+dfsg1-9ubuntu3 amd64
-sasl2-bin/resolute 2.1.28+dfsg1-9ubuntu3 i386
+sasl2-bin/resolute-security 2.1.28+dfsg1-9ubuntu3.1 amd64
+sasl2-bin/resolute-security 2.1.28+dfsg1-9ubuntu3.1 i386
 sasm/resolute 3.15.0+ds-1build1 amd64
 sasmodels-private-libs/resolute 1.0.12-2 amd64
 sass-elisp/resolute,resolute 3.0.15-4.4build1 all
@@ -80482,7 +80493,7 @@ searchandrescue-data/resolute,resolute 1.7.0-2 all
 searchandrescue/resolute 1.7.0+dfsg-2 amd64
 seascope/resolute,resolute 0.9+8a669e0e-3build1 all
 seastar-dev/resolute 25.05.0-1 amd64
-seatd/resolute 0.9.2-2 amd64
+seatd/resolute,now 0.9.2-2 amd64 [installed,automatic]
 seatd/resolute 0.9.2-2 i386
 seaview/resolute 1:5.1+20251106-1 amd64
 sec/resolute,resolute 2.9.4-1 all
@@ -80914,8 +80925,8 @@ slowhttptest/resolute 1.9.0-1build3 amd64
 slowloris/resolute,resolute 0.2.6+git20230430.890f72d-2build1 all
 slrn/resolute 1.0.3+dfsg-10 amd64
 slrnpull/resolute 1.0.3+dfsg-10 amd64
-slsh/resolute 2.3.3-5build1 amd64
-slsh/resolute 2.3.3-5build1 i386
+slsh/resolute-security 2.3.3-5ubuntu0.1 amd64
+slsh/resolute-security 2.3.3-5ubuntu0.1 i386
 slt/resolute 0.0.git20140301-6build4 amd64
 sludge-compiler/resolute 2.2.2-5build7 amd64
 sludge-doc/resolute,resolute 2.2.2-5build7 all
@@ -81060,8 +81071,8 @@ snd-gui-jack/resolute 26.1-1 amd64
 snd-gui-pulse/resolute 26.1-1 amd64
 snd-nox/resolute 26.1-1 amd64
 snd/resolute,resolute 26.1-1 all
-sndfile-programs/resolute 1.2.2-4 amd64
-sndfile-programs/resolute 1.2.2-4 i386
+sndfile-programs/resolute-security 1.2.2-4ubuntu0.26.04.1 amd64
+sndfile-programs/resolute-security 1.2.2-4ubuntu0.26.04.1 i386
 sndfile-tools/resolute 1.5-4build1 amd64
 sndio-tools/resolute 1.10.0-0.2 amd64
 sndio-tools/resolute 1.10.0-0.2 i386
@@ -81297,9 +81308,9 @@ speechd-up/resolute 0.5~20110719-15build1 amd64
 speedcrunch/resolute 0.12.0-8 amd64
 speedometer/resolute,resolute 2.9-0.2build1 all
 speedtest-cli/resolute,resolute 2.1.3-3build1 all
-speex-doc/resolute,resolute 1.2.1-3build1 all
-speex/resolute 1.2.1-3build1 amd64
-speex/resolute 1.2.1-3build1 i386
+speex-doc/resolute-security,resolute-security 1.2.1-3ubuntu0.26.04.1 all
+speex/resolute-security 1.2.1-3ubuntu0.26.04.1 amd64
+speex/resolute-security 1.2.1-3ubuntu0.26.04.1 i386
 spell/resolute 1.1-5 amd64
 spellcast-doc/resolute,resolute 1.5+nmu2build2 all
 spellcast/resolute 1.0-22build1 amd64
@@ -81384,11 +81395,11 @@ sqlformat/resolute-updates,resolute-updates,resolute-security,resolute-security 
 sqlgrey/resolute,resolute 1:1.8.0-5.2build1 all
 sqlite-modern-cpp-dev/resolute,resolute 3.2+git20231203-3build1 all
 sqlite-utils/resolute,resolute 3.38-1 all
-sqlite3-doc/resolute-updates,resolute-updates,resolute-security,resolute-security 3.46.1-9ubuntu0.3 all
-sqlite3-tools/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 amd64
-sqlite3-tools/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 i386
-sqlite3/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 amd64
-sqlite3/resolute-updates,resolute-security 3.46.1-9ubuntu0.3 i386
+sqlite3-doc/resolute-security,resolute-security 3.46.1-9ubuntu0.5 all
+sqlite3-tools/resolute-security 3.46.1-9ubuntu0.5 amd64
+sqlite3-tools/resolute-security 3.46.1-9ubuntu0.5 i386
+sqlite3/resolute-security 3.46.1-9ubuntu0.5 amd64
+sqlite3/resolute-security 3.46.1-9ubuntu0.5 i386
 sqlitebrowser/resolute 3.13.1-1 amd64
 sqlitestudio-plugins/resolute 3.4.21+ds-1 amd64
 sqlitestudio/resolute 3.4.21+ds-1 amd64
@@ -82067,7 +82078,7 @@ systemd-container/resolute-updates 259.9-0ubuntu0.1 i386
 systemd-coredump/resolute-updates 259.9-0ubuntu0.1 amd64
 systemd-coredump/resolute-updates 259.9-0ubuntu0.1 i386
 systemd-cron/resolute 2.6.0-1 amd64
-systemd-cryptsetup/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+systemd-cryptsetup/resolute-updates,now 259.9-0ubuntu0.1 amd64 [installed,automatic]
 systemd-cryptsetup/resolute-updates 259.9-0ubuntu0.1 i386
 systemd-dev/resolute-updates,resolute-updates 259.9-0ubuntu0.1 all
 systemd-homed/resolute-updates 259.9-0ubuntu0.1 amd64
@@ -82076,11 +82087,11 @@ systemd-hwe-hwdb/resolute,resolute,now 259.5.3ubuntu all [installed,automatic]
 systemd-journal-remote/resolute-updates 259.9-0ubuntu0.1 amd64
 systemd-journal-remote/resolute-updates 259.9-0ubuntu0.1 i386
 systemd-netlogd/resolute 1.4.5-1 amd64
-systemd-oomd/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+systemd-oomd/resolute-updates,now 259.9-0ubuntu0.1 amd64 [installed,automatic]
 systemd-oomd/resolute-updates 259.9-0ubuntu0.1 i386
 systemd-repart/resolute-updates 259.9-0ubuntu0.1 amd64
 systemd-repart/resolute-updates 259.9-0ubuntu0.1 i386
-systemd-resolved/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+systemd-resolved/resolute-updates,now 259.9-0ubuntu0.1 amd64 [installed,automatic]
 systemd-resolved/resolute-updates 259.9-0ubuntu0.1 i386
 systemd-standalone-shutdown/resolute-updates 259.9-0ubuntu0.1 amd64
 systemd-standalone-shutdown/resolute-updates 259.9-0ubuntu0.1 i386
@@ -82088,7 +82099,7 @@ systemd-standalone-sysusers/resolute-updates 259.9-0ubuntu0.1 amd64
 systemd-standalone-sysusers/resolute-updates 259.9-0ubuntu0.1 i386
 systemd-standalone-tmpfiles/resolute-updates 259.9-0ubuntu0.1 amd64
 systemd-standalone-tmpfiles/resolute-updates 259.9-0ubuntu0.1 i386
-systemd-sysv/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+systemd-sysv/resolute-updates,now 259.9-0ubuntu0.1 amd64 [installed,automatic]
 systemd-sysv/resolute-updates 259.9-0ubuntu0.1 i386
 systemd-tests/resolute-updates 259.9-0ubuntu0.1 amd64
 systemd-tests/resolute-updates 259.9-0ubuntu0.1 i386
@@ -82098,7 +82109,7 @@ systemd-ukify/resolute-updates,resolute-updates 259.9-0ubuntu0.1 all
 systemd-userdbd/resolute-updates 259.9-0ubuntu0.1 amd64
 systemd-userdbd/resolute-updates 259.9-0ubuntu0.1 i386
 systemd-zram-generator/resolute 1.2.1-2 amd64
-systemd/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+systemd/resolute-updates,now 259.9-0ubuntu0.1 amd64 [installed,automatic]
 systemd/resolute-updates 259.9-0ubuntu0.1 i386
 systempreferences.app/resolute 1.2.1-4build1 amd64
 systemsettings/resolute-updates,now 4:6.6.5-0ubuntu0.1 amd64 [installed,automatic]
@@ -83743,7 +83754,7 @@ tuxedo-board-x6ar55xu/tuxedo,tuxedo 1.0.1 all
 tuxedo-board-xxar4nax/tuxedo,tuxedo 1.0.1 all
 tuxedo-board-xxkk4nax-xxsp4nax/tuxedo,tuxedo 1.0.0 all
 tuxedo-calamares-configuration/tuxedo,tuxedo 4.6.0 all
-tuxedo-control-center/tuxedo 3.1.3 amd64
+tuxedo-control-center/tuxedo 3.1.4 amd64
 tuxedo-drivers/tuxedo,tuxedo,now 4.25.0 all [installed]
 tuxedo-fix-acpi-backlight-video/tuxedo,tuxedo 1.0.1 all
 tuxedo-fix-amdgpu-backlight-aux-off/tuxedo,tuxedo 1.0.1 all
@@ -83767,14 +83778,14 @@ tuxedo-fix-sirius-hdmi-detection/tuxedo,tuxedo 1.0.4 all
 tuxedo-fix-wifi-set-reg-domain/tuxedo,tuxedo 2.0.2 all
 tuxedo-fix-xa15-core/tuxedo,tuxedo 1.0.1 all
 tuxedo-libasricore/tuxedo 0.0.43.1 amd64
-tuxedo-nvidia-driver-default-pinning/tuxedo 1.0-620-tux1 amd64 [upgradable from: 1.0-580-tux1]
+tuxedo-nvidia-driver-default-pinning/tuxedo,now 1.0-620-tux1 amd64 [installed]
 tuxedo-reboot-into-grub/tuxedo,tuxedo 1.0.6 all
 tuxedo-repository/tuxedo,tuxedo,now 1.0.3+26.04 all [installed,automatic]
 tuxedo-runtime/tuxedo,tuxedo 1.0.0 all
 tuxedo-suite/tuxedo,tuxedo,now 1.1.0 all [installed,automatic]
 tuxedo-systeminfos/tuxedo,tuxedo 1:3.1.0 all
 tuxedo-tomte-light/tuxedo,tuxedo 2.0.0 all
-tuxedo-tomte/tuxedo 3.0.6+26.04 amd64 [upgradable from: 3.0.5+26.04]
+tuxedo-tomte/tuxedo,now 3.0.6+26.04 amd64 [installed]
 tuxedo-webfai-creator/tuxedo 2.0.1+52192a09 amd64
 tuxedo-yt6801/tuxedo,tuxedo,now 1.0.32 all [installed,automatic]
 tuxfootball/resolute 0.3.1-10build1 amd64
@@ -83828,7 +83839,7 @@ typespeed/resolute 0.6.5-8build1 amd64
 tzc/resolute 2.6.16.1build1 amd64
 tzdata-icu/resolute-security,resolute-security 2026f-0ubuntu0.26.04.1 all
 tzdata-legacy/resolute-security,resolute-security 2026f-0ubuntu0.26.04.1 all
-tzdata/resolute-security,resolute-security 2026f-0ubuntu0.26.04.1 all [upgradable from: 2026e-0ubuntu0.26.04.1]
+tzdata/resolute-security,resolute-security,now 2026f-0ubuntu0.26.04.1 all [installed,automatic]
 tzdiff/resolute,resolute 1.2.1-1build1 all
 tzwatch/resolute,resolute 1.5.0-1 all
 u-boot-efi-dtb/resolute,resolute 5 all
@@ -83903,7 +83914,7 @@ ubuntu-gnome-wallpapers-xenial/resolute,resolute 16.10.4 all
 ubuntu-gnome-wallpapers-yakkety/resolute,resolute 16.10.4 all
 ubuntu-gnome-wallpapers/resolute,resolute 16.10.4 all
 ubuntu-helper-virt-hwe/resolute-updates,resolute-updates 1:10.2.1+ds-1ubuntu4.4 all
-ubuntu-insights/resolute-updates 0.9.3ubuntu0.1 amd64 [upgradable from: 0.9.3ubuntu]
+ubuntu-insights/resolute-updates,now 0.9.3ubuntu0.1 amd64 [installed,automatic]
 ubuntu-kernel-accessories/resolute-updates,now 1.570.4 amd64 [installed,automatic]
 ubuntu-keyring/resolute,resolute,now 2023.11.28.1build1 all [installed,automatic]
 ubuntu-kylin-docs/resolute,resolute 20.04.0build1 all
@@ -83950,8 +83961,8 @@ ubuntu-mono/resolute,resolute 24.04-0ubuntu2 all
 ubuntu-oem-keyring/resolute,resolute 2023.11.28.1build1 all
 ubuntu-policy/resolute,resolute 3.8.2.0ubuntu4 all
 ubuntu-pro-auto-attach/resolute-updates 38ubuntu0~26.04 all
-ubuntu-pro-client-l10n/resolute-updates 38ubuntu0~26.04 amd64 [upgradable from: 37.2ubuntu0.1]
-ubuntu-pro-client/resolute-updates 38ubuntu0~26.04 amd64 [upgradable from: 37.2ubuntu0.1]
+ubuntu-pro-client-l10n/resolute-updates,now 38ubuntu0~26.04 amd64 [installed,automatic]
+ubuntu-pro-client/resolute-updates,now 38ubuntu0~26.04 amd64 [installed,automatic]
 ubuntu-proxy-manager/resolute 0.1.1build1 amd64
 ubuntu-raspi-settings-desktop/resolute-updates,resolute-updates 26.04.3 all
 ubuntu-raspi-settings-server/resolute-updates,resolute-updates 26.04.3 all
@@ -84127,7 +84138,7 @@ ucx-utils/resolute 1.20.0+ds-4ubuntu2 amd64
 udav/resolute 8.0.3+ds.1-1build1 amd64
 udcli/resolute 0+20221013-1.1build1 amd64
 udev-hid-bpf/tuxedo,now 2.2.0.20251121-1~tux1 amd64 [installed,automatic]
-udev/resolute-updates 259.9-0ubuntu0.1 amd64 [upgradable from: 259.5-0ubuntu3.4]
+udev/resolute-updates,now 259.9-0ubuntu0.1 amd64 [installed,automatic]
 udev/resolute-updates 259.9-0ubuntu0.1 i386
 udevil/resolute 0.4.4-5 amd64
 udfclient/resolute 0.8.21-1build1 amd64
@@ -84759,7 +84770,7 @@ vim-autopairs/resolute,resolute 4.2.0-1 all
 vim-autopep8/resolute,resolute 1.2.0-3build1 all
 vim-bitbake/resolute,resolute 0~git20220408-2build1 all
 vim-command-t/resolute 5.0.5-2build1 amd64
-vim-common/resolute-updates,resolute-updates 2:9.1.2141-1ubuntu4.10 all [upgradable from: 2:9.1.2141-1ubuntu4.9]
+vim-common/resolute-updates,resolute-updates,now 2:9.1.2141-1ubuntu4.10 all [installed,automatic]
 vim-ctrlp/resolute,resolute 1.81+git20220803-1build1 all
 vim-doc/resolute-updates,resolute-updates 2:9.1.2141-1ubuntu4.10 all
 vim-easy-align/resolute,resolute 2.10.0-3 all
@@ -84805,7 +84816,7 @@ vim-syntastic/resolute,resolute 3.10.0-3build1 all
 vim-syntax-gtk/resolute,resolute 20110314-1.1build1 all
 vim-tabular/resolute,resolute 1.0-8build1 all
 vim-textobj-user/resolute,resolute 0.7.6-3build1 all
-vim-tiny/resolute-updates 2:9.1.2141-1ubuntu4.10 amd64 [upgradable from: 2:9.1.2141-1ubuntu4.9]
+vim-tiny/resolute-updates,now 2:9.1.2141-1ubuntu4.10 amd64 [installed,automatic]
 vim-tiny/resolute-updates 2:9.1.2141-1ubuntu4.10 i386
 vim-tjp/resolute,resolute 3.8.1-1build1 all
 vim-tlib/resolute,resolute 1.28-1build1 all
@@ -86220,11 +86231,11 @@ xsdcxx/resolute 4.0.0-10build1 amd64
 xsecurelock/resolute 1.9.0-3 amd64
 xsel/resolute 1.2.1-1build1 amd64
 xsensors/resolute 0.80-2build1 amd64
-xserver-common/resolute-updates,resolute-updates 2:21.1.22-1ubuntu1.3 all [upgradable from: 2:21.1.22-1ubuntu1.2]
+xserver-common/resolute-updates,resolute-updates,now 2:21.1.22-1ubuntu1.3 all [installed,automatic]
 xserver-x2gokdrive/resolute 0.0.0.3-2build1 amd64
 xserver-xephyr/resolute-updates 2:21.1.22-1ubuntu1.3 amd64
 xserver-xephyr/resolute-updates 2:21.1.22-1ubuntu1.3 i386
-xserver-xorg-core/resolute-updates 2:21.1.22-1ubuntu1.3 amd64 [upgradable from: 2:21.1.22-1ubuntu1.2]
+xserver-xorg-core/resolute-updates,now 2:21.1.22-1ubuntu1.3 amd64 [installed,automatic]
 xserver-xorg-core/resolute-updates 2:21.1.22-1ubuntu1.3 i386
 xserver-xorg-dev/resolute-updates 2:21.1.22-1ubuntu1.3 amd64
 xserver-xorg-dev/resolute-updates 2:21.1.22-1ubuntu1.3 i386
@@ -86271,7 +86282,7 @@ xserver-xorg-video-nvidia-595/resolute-updates,resolute-security 595.99.02-0ubun
 xserver-xorg-video-nvidia-610/resolute-updates,resolute-security 610.57.04-0ubuntu0.26.04.4 amd64
 xserver-xorg-video-nvidia-615-server/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
 xserver-xorg-video-nvidia-615/resolute-updates,resolute-security 615.71.09-0ubuntu0.26.04.2 amd64
-xserver-xorg-video-nvidia/tuxedo,now 2:580.178.04-1tux1 amd64 [installed,automatic]
+xserver-xorg-video-nvidia/tuxedo,now 2:620.70.06-0tux2 amd64 [installed,automatic]
 xserver-xorg-video-openchrome/resolute 1:0.6.0-5 amd64
 xserver-xorg-video-qxl/resolute 0.1.6-1.1build1 amd64
 xserver-xorg-video-r128/resolute 6.13.0-1build1 amd64
@@ -86375,7 +86386,7 @@ xwit/resolute 3.4-16.1 amd64
 xwpe/resolute 1.5.30a-4build1 amd64
 xwrited/resolute 3-2build3 amd64
 xwrits/resolute 2.26-1build1 amd64
-xxd/resolute-updates 2:9.1.2141-1ubuntu4.10 amd64 [upgradable from: 2:9.1.2141-1ubuntu4.9]
+xxd/resolute-updates,now 2:9.1.2141-1ubuntu4.10 amd64 [installed,automatic]
 xxd/resolute-updates 2:9.1.2141-1ubuntu4.10 i386
 xxdiff-scripts/resolute,resolute 1:5.1+git20250320+dfsg-1build1 all
 xxdiff/resolute 1:5.1+git20250320+dfsg-1build1 amd64
@@ -86663,8 +86674,8 @@ zim/resolute,resolute 0.76.3-2 all
 zinnia-utils/resolute 0.06-9 amd64
 zint-qt/resolute 2.15.0-1build1 amd64
 zint/resolute 2.15.0-1build1 amd64
-zip/resolute,now 3.0-15ubuntu3 amd64 [installed,automatic]
-zip/resolute 3.0-15ubuntu3 i386
+zip/resolute-security 3.0-15ubuntu3.1 amd64 [upgradable from: 3.0-15ubuntu3]
+zip/resolute-security 3.0-15ubuntu3.1 i386
 zipalign/resolute 1:10.0.0+r36-1.1build1 amd64
 zipcmp/resolute 1.11.4-2 amd64
 zipmerge/resolute 1.11.4-2 amd64
