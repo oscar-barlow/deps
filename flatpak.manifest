@@ -1,29 +1,31 @@
 calibre	com.calibre_ebook.calibre	9.18.0	stable	system
-Discord	com.discordapp.Discord	1.0.171	stable	system
-Postman	com.getpostman.Postman	12.38.3	stable	system
+Discord	com.discordapp.Discord	1.0.172	stable	system
+Postman	com.getpostman.Postman	12.39.6	stable	system
 Foliate	com.github.johnfactotum.Foliate	3.3.0	stable	system
 MakeMKV	com.makemkv.MakeMKV	2.0.0	stable	system
 ZapZap	com.rtosta.zapzap	7.5.1	stable	system
 Slack	com.slack.Slack	4.53.280	stable	system
-Bottles	com.usebottles.bottles	67.7	stable	system
+Bottles	com.usebottles.bottles	67.11	stable	system
 Steam Link	com.valvesoftware.SteamLink	1.4.5.326	stable	system
-Zed	dev.zed.Zed	v1.29.3	stable	system
+Zed	dev.zed.Zed	v1.31.0	stable	system
 Beekeeper Studio	io.beekeeperstudio.Studio	5.8.1	stable	system
 Tomatillo	io.github.diegopvlk.Tomatillo	1.1.1	stable	system
 Hidamari	io.github.jeffshee.Hidamari	3.7	stable	system
-Bazaar	io.github.kolunmi.Bazaar	0.10.0	stable	system
+Bazaar	io.github.kolunmi.Bazaar	0.10.1	stable	system
 Obsidian	md.obsidian.Obsidian	1.15.1	stable	system
 Freedesktop Platform	org.freedesktop.Platform	freedesktop-sdk-25.08.20	25.08	system
-Freedesktop Platform	org.freedesktop.Platform	freedesktop-sdk-26.08.4	26.08	system
+Freedesktop Platform	org.freedesktop.Platform	freedesktop-sdk-26.08.6	26.08	system
 i386	org.freedesktop.Platform.Compat.i386		25.08	system
 Mesa	org.freedesktop.Platform.GL.default	26.2.7	25.08	system
 Mesa (Extra)	org.freedesktop.Platform.GL.default	26.2.7	25.08-extra	system
-Mesa	org.freedesktop.Platform.GL.default	26.2.5	26.08	system
-Mesa (Extra)	org.freedesktop.Platform.GL.default	26.2.5	26.08-extra	system
+Mesa	org.freedesktop.Platform.GL.default	26.2.8	26.08	system
+Mesa (Extra)	org.freedesktop.Platform.GL.default	26.2.8	26.08-extra	system
 nvidia-580-178-04	org.freedesktop.Platform.GL.nvidia-580-178-04		1.4	system
+nvidia-620-70-06	org.freedesktop.Platform.GL.nvidia-620-70-06		1.4	system
 Mesa	org.freedesktop.Platform.GL32.default	26.2.7	25.08	system
 Mesa (Extra)	org.freedesktop.Platform.GL32.default	26.2.7	25.08-extra	system
 nvidia-580-178-04	org.freedesktop.Platform.GL32.nvidia-580-178-04		1.4	system
+nvidia-620-70-06	org.freedesktop.Platform.GL32.nvidia-620-70-06		1.4	system
 Intel VAAPI driver	org.freedesktop.Platform.VAAPI.Intel		25.08	system
 Intel VAAPI driver	org.freedesktop.Platform.VAAPI.Intel		26.08	system
 i386	org.freedesktop.Platform.VAAPI.Intel.i386		25.08	system
@@ -34,7 +36,7 @@ Codecs Extra Extension	org.freedesktop.Platform.codecs-extra		25.08-extra	system
 Codecs Extra Extension	org.freedesktop.Platform.codecs-extra		26.08-extra	system
 i386	org.freedesktop.Platform.codecs_extra.i386		25.08-extra	system
 openh264	org.freedesktop.Platform.openh264	2.5.1	2.5.1	system
-Freedesktop SDK	org.freedesktop.Sdk	freedesktop-sdk-26.08.4	26.08	system
+Freedesktop SDK	org.freedesktop.Sdk	freedesktop-sdk-26.08.6	26.08	system
 GNU Image Manipulation Program	org.gimp.GIMP	3.2.8	stable	system
 GNOME Application Platform version 49	org.gnome.Platform		49	system
 GNOME Application Platform version 50	org.gnome.Platform		50	system
