@@ -26572,8 +26572,8 @@ libegl-amber0/resolute 21.3.9-0ubuntu3 amd64
 libegl-amber0/resolute 21.3.9-0ubuntu3 i386
 libegl-dev/resolute,now 1.7.0-3 amd64 [installed,automatic]
 libegl-dev/resolute 1.7.0-3 i386
-libegl-mesa0/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64 [upgradable from: 26.0.8-1ubuntu0.3]
-libegl-mesa0/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386 [upgradable from: 26.0.8-1ubuntu0.3]
+libegl-mesa0/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 amd64 [installed,automatic]
+libegl-mesa0/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 i386 [installed,automatic]
 libegl1-mesa-dev/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 amd64 [installed,automatic]
 libegl1-mesa-dev/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386
 libegl1/resolute,now 1.7.0-3 amd64 [installed,automatic]
@@ -27481,7 +27481,7 @@ libflann1.9/resolute 1.9.2+dfsg-7 amd64
 libflashprog-dev/resolute 1.5-1 amd64
 libflashprog1/resolute 1.5-1 amd64
 libflashrom-dev/resolute-updates 1.6.0-2ubuntu1.1 amd64
-libflashrom1/resolute-updates,now 1.6.0-2ubuntu1.1 amd64 [installed,auto-removable]
+libflashrom1/resolute-updates 1.6.0-2ubuntu1.1 amd64
 libflatbuffers-dev/resolute 23.5.26+dfsg-4build1 amd64
 libflatbuffers23.5.26/resolute 23.5.26+dfsg-4build1 amd64
 libflathashmap-dev/resolute,resolute 0.0+git20180715.2c46874-2build1 all
@@ -27796,7 +27796,7 @@ libfsxfs-dev/resolute 20240501-1ubuntu3 amd64
 libfsxfs-utils/resolute 20240501-1ubuntu3 amd64
 libfsxfs1t64/resolute 20240501-1ubuntu3 amd64
 libftdi-dev/resolute 0.20-4ubuntu6 amd64
-libftdi1-2/resolute,now 1.6~rc1-1build1 amd64 [installed,auto-removable]
+libftdi1-2/resolute 1.6~rc1-1build1 amd64
 libftdi1-2/resolute 1.6~rc1-1build1 i386
 libftdi1-dbg/resolute 0.20-4ubuntu6 amd64
 libftdi1-dev/resolute 1.6~rc1-1build1 amd64
@@ -28042,8 +28042,8 @@ libgavl-doc/resolute,resolute 2.0.1-1 all
 libgavl3/resolute 2.0.1-1 amd64
 libgbm-dev/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64
 libgbm-dev/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386
-libgbm1/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64 [upgradable from: 26.0.8-1ubuntu0.3]
-libgbm1/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386 [upgradable from: 26.0.8-1ubuntu0.3]
+libgbm1/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 amd64 [installed,automatic]
+libgbm1/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 i386 [installed,automatic]
 libgbtools-dev/resolute 4.44.1+dfsg-8 amd64
 libgbtools0t64/resolute 4.44.1+dfsg-8 amd64
 libgc-dev/resolute 1:8.2.12-1 amd64
@@ -32084,8 +32084,8 @@ libgl1-amber-dri/resolute 21.3.9-0ubuntu3 amd64
 libgl1-amber-dri/resolute 21.3.9-0ubuntu3 i386
 libgl1-mesa-dev/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64
 libgl1-mesa-dev/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386
-libgl1-mesa-dri/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64 [upgradable from: 26.0.8-1ubuntu0.3]
-libgl1-mesa-dri/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386 [upgradable from: 26.0.8-1ubuntu0.3]
+libgl1-mesa-dri/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 amd64 [installed,automatic]
+libgl1-mesa-dri/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 i386 [installed,automatic]
 libgl1/resolute,now 1.7.0-3 amd64 [installed,automatic]
 libgl1/resolute,now 1.7.0-3 i386 [installed,automatic]
 libgl2ps-dev/resolute 1.4.2+dfsg1-4 amd64
@@ -32319,8 +32319,8 @@ libglx-amber0/resolute 21.3.9-0ubuntu3 amd64
 libglx-amber0/resolute 21.3.9-0ubuntu3 i386
 libglx-dev/resolute,now 1.7.0-3 amd64 [installed,automatic]
 libglx-dev/resolute 1.7.0-3 i386
-libglx-mesa0/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64 [upgradable from: 26.0.8-1ubuntu0.3]
-libglx-mesa0/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386 [upgradable from: 26.0.8-1ubuntu0.3]
+libglx-mesa0/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 amd64 [installed,automatic]
+libglx-mesa0/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 i386 [installed,automatic]
 libglx0/resolute,now 1.7.0-3 amd64 [installed,automatic]
 libglx0/resolute,now 1.7.0-3 i386 [installed,automatic]
 libglycin-2-0/resolute-updates,now 2.1.5+ds-0ubuntu0.2 amd64 [installed,automatic]
@@ -35106,7 +35106,7 @@ libjcabi-aspects-java/resolute,resolute 0.22.6-1build1 all
 libjcabi-log-java/resolute,resolute 0.19.0-1build1 all
 libjcat-dev/resolute 0.2.5-1build1 amd64
 libjcat-tests/resolute 0.2.5-1build1 amd64
-libjcat1/resolute,now 0.2.5-1build1 amd64 [installed,auto-removable]
+libjcat1/resolute 0.2.5-1build1 amd64
 libjcdf-java-doc/resolute,resolute 1.2.5+dfsg-1 all
 libjcdf-java/resolute,resolute 1.2.5+dfsg-1 all
 libjchart2d-java-doc/resolute,resolute 3.2.2+dfsg2-3 all
@@ -37277,9 +37277,9 @@ libllvm19/resolute 1:19.1.7-20ubuntu4 i386
 libllvm20/resolute 1:20.1.8-2ubuntu8 amd64
 libllvm20/resolute 1:20.1.8-2ubuntu8 i386
 libllvm21/resolute,now 1:21.1.8-6ubuntu1 amd64 [installed,automatic]
-libllvm21/resolute,now 1:21.1.8-6ubuntu1 i386 [installed,automatic]
-libllvm22/resolute,resolute-updates 1:22.1.2-1ubuntu1 amd64
-libllvm22/resolute,resolute-updates 1:22.1.2-1ubuntu1 i386
+libllvm21/resolute,now 1:21.1.8-6ubuntu1 i386 [installed,auto-removable]
+libllvm22/resolute,resolute-updates,now 1:22.1.2-1ubuntu1 amd64 [installed,automatic]
+libllvm22/resolute,resolute-updates,now 1:22.1.2-1ubuntu1 i386 [installed,automatic]
 libllvmlibc-18-dev/resolute 1:18.1.8-20ubuntu8 amd64
 libllvmlibc-19-dev/resolute 1:19.1.7-20ubuntu4 amd64
 libllvmlibc-20-dev/resolute 1:20.1.8-2ubuntu8 amd64
@@ -53501,7 +53501,7 @@ libyyjson-doc/resolute,resolute 0.12.0+ds-1 all
 libyyjson0/resolute 0.12.0+ds-1 amd64
 libz-mingw-w64-dev/resolute,resolute 1.3.1+dfsg-2 all
 libz-mingw-w64/resolute,resolute 1.3.1+dfsg-2 all
-libz3-4/resolute,resolute-updates 4.13.3-1build1 amd64
+libz3-4/resolute,resolute-updates,now 4.13.3-1build1 amd64 [installed,automatic]
 libz3-4/resolute,resolute-updates 4.13.3-1build1 i386
 libz3-dev/resolute,resolute-updates 4.13.3-1build1 amd64
 libz3-dev/resolute,resolute-updates 4.13.3-1build1 i386
@@ -54376,10 +54376,10 @@ linux-headers-7.0.0-107027-tuxedo/tuxedo 7.0.0-107027.27tux1 amd64
 linux-headers-7.0.0-108029-tuxedo/tuxedo 7.0.0-108029.29tux1 amd64
 linux-headers-7.0.0-110030-tuxedo/tuxedo 7.0.0-110030.30tux1 amd64
 linux-headers-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
-linux-headers-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,automatic]
+linux-headers-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,auto-removable]
 linux-headers-7.0.0-113038-tuxedo/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-headers-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
-linux-headers-7.0.0-114044-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64
+linux-headers-7.0.0-114044-tuxedo/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
 linux-headers-7.0.0-14-generic/resolute 7.0.0-14.14 amd64
 linux-headers-7.0.0-14-realtime/resolute 7.0.0-14.14.1 amd64
 linux-headers-7.0.0-14/resolute,resolute 7.0.0-14.14 all
@@ -54472,7 +54472,7 @@ linux-headers-realtime-7.0/resolute-updates,resolute-security 7.0.0-44.44.1 amd6
 linux-headers-realtime-hwe-26.04-edge/resolute-updates,resolute-security 7.0.0-44.44.1 amd64
 linux-headers-realtime-hwe-26.04/resolute-updates,resolute-security 7.0.0-44.44.1 amd64
 linux-headers-realtime/resolute-updates,resolute-security 7.0.0-44.44.1 amd64
-linux-headers-tuxedo-26.04/tuxedo 7.0.0-114044.44tux1 amd64 [upgradable from: 7.0.0-113038.38tux1]
+linux-headers-tuxedo-26.04/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
 linux-headers-virtual-7.0/resolute-updates 7.0.0-48.48 amd64
 linux-headers-virtual-hwe-24.04-edge/resolute-updates 7.0.0-48.48 amd64
 linux-headers-virtual-hwe-24.04/resolute-updates 7.0.0-48.48 amd64
@@ -54619,10 +54619,10 @@ linux-image-7.0.0-107027-tuxedo/tuxedo 7.0.0-107027.27tux1 amd64
 linux-image-7.0.0-108029-tuxedo/tuxedo 7.0.0-108029.29tux1 amd64
 linux-image-7.0.0-110030-tuxedo/tuxedo 7.0.0-110030.30tux1 amd64
 linux-image-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
-linux-image-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,automatic]
+linux-image-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,auto-removable]
 linux-image-7.0.0-113038-tuxedo/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-image-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
-linux-image-7.0.0-114044-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64
+linux-image-7.0.0-114044-tuxedo/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
 linux-image-7.0.0-14-generic/resolute 7.0.0-14.14 amd64
 linux-image-7.0.0-14-realtime/resolute 7.0.0-14.14.1 amd64
 linux-image-7.0.0-15-generic/resolute-updates,resolute-security 7.0.0-15.15 amd64
@@ -54707,7 +54707,7 @@ linux-image-realtime-7.0/resolute-updates,resolute-security 7.0.0-44.44.1 amd64
 linux-image-realtime-hwe-26.04-edge/resolute-updates,resolute-security 7.0.0-44.44.1 amd64
 linux-image-realtime-hwe-26.04/resolute-updates,resolute-security 7.0.0-44.44.1 amd64
 linux-image-realtime/resolute-updates,resolute-security 7.0.0-44.44.1 amd64
-linux-image-tuxedo-26.04/tuxedo 7.0.0-114044.44tux1 amd64 [upgradable from: 7.0.0-113038.38tux1]
+linux-image-tuxedo-26.04/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
 linux-image-uc-7.0.0-1002-gke/resolute-updates,resolute-security 7.0.0-1002.3 amd64
 linux-image-uc-7.0.0-1003-gcp/resolute 7.0.0-1003.3 amd64
 linux-image-uc-7.0.0-1003-gke/resolute-updates,resolute-security 7.0.0-1003.4 amd64
@@ -56102,10 +56102,10 @@ linux-modules-7.0.0-107027-tuxedo/tuxedo 7.0.0-107027.27tux1 amd64
 linux-modules-7.0.0-108029-tuxedo/tuxedo 7.0.0-108029.29tux1 amd64
 linux-modules-7.0.0-110030-tuxedo/tuxedo 7.0.0-110030.30tux1 amd64
 linux-modules-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
-linux-modules-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,automatic]
+linux-modules-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,auto-removable]
 linux-modules-7.0.0-113038-tuxedo/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-modules-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
-linux-modules-7.0.0-114044-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64
+linux-modules-7.0.0-114044-tuxedo/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
 linux-modules-7.0.0-14-generic/resolute 7.0.0-14.14 amd64
 linux-modules-7.0.0-14-realtime/resolute 7.0.0-14.14.1 amd64
 linux-modules-7.0.0-15-generic/resolute-updates,resolute-security 7.0.0-15.15 amd64
@@ -60489,10 +60489,10 @@ linux-tools-7.0.0-107027-tuxedo/tuxedo 7.0.0-107027.27tux1 amd64
 linux-tools-7.0.0-108029-tuxedo/tuxedo 7.0.0-108029.29tux1 amd64
 linux-tools-7.0.0-110030-tuxedo/tuxedo 7.0.0-110030.30tux1 amd64
 linux-tools-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
-linux-tools-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,automatic]
+linux-tools-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,auto-removable]
 linux-tools-7.0.0-113038-tuxedo/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-tools-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
-linux-tools-7.0.0-114044-tuxedo/tuxedo 7.0.0-114044.44tux1 amd64
+linux-tools-7.0.0-114044-tuxedo/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
 linux-tools-7.0.0-14-generic/resolute 7.0.0-14.14 amd64
 linux-tools-7.0.0-14-realtime/resolute 7.0.0-14.14.1 amd64
 linux-tools-7.0.0-14/resolute 7.0.0-14.14 amd64
@@ -60596,7 +60596,7 @@ linux-tools-virtual-hwe-26.04/resolute-updates 7.0.0-48.48 amd64
 linux-tools-virtual/resolute-updates 7.0.0-48.48 amd64
 linux-tools-vmware-7.0/resolute-updates,resolute-security 7.0.0-1007.7 amd64
 linux-tools-vmware/resolute-updates,resolute-security 7.0.0-1007.7 amd64
-linux-tuxedo-26.04/tuxedo 7.0.0-114044.44tux1 amd64 [upgradable from: 7.0.0-113038.38tux1]
+linux-tuxedo-26.04/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
 linux-tuxedo-7.0-26.04-cloud-tools-7.0.0-104022/tuxedo 7.0.0-104022.22tux1 amd64
 linux-tuxedo-7.0-26.04-cloud-tools-7.0.0-105027/tuxedo 7.0.0-105027.27tux1 amd64
 linux-tuxedo-7.0-26.04-cloud-tools-7.0.0-107027/tuxedo 7.0.0-107027.27tux1 amd64
@@ -60613,20 +60613,20 @@ linux-tuxedo-7.0-26.04-headers-7.0.0-107027/tuxedo,tuxedo 7.0.0-107027.27tux1 al
 linux-tuxedo-7.0-26.04-headers-7.0.0-108029/tuxedo,tuxedo 7.0.0-108029.29tux1 all
 linux-tuxedo-7.0-26.04-headers-7.0.0-110030/tuxedo,tuxedo 7.0.0-110030.30tux1 all
 linux-tuxedo-7.0-26.04-headers-7.0.0-111030/tuxedo,tuxedo 7.0.0-111030.30tux1 all
-linux-tuxedo-7.0-26.04-headers-7.0.0-111034/tuxedo,tuxedo,now 7.0.0-111034.34tux1 all [installed,automatic]
+linux-tuxedo-7.0-26.04-headers-7.0.0-111034/tuxedo,tuxedo,now 7.0.0-111034.34tux1 all [installed,auto-removable]
 linux-tuxedo-7.0-26.04-headers-7.0.0-113038/tuxedo,tuxedo,now 7.0.0-113038.38tux1 all [installed,automatic]
 linux-tuxedo-7.0-26.04-headers-7.0.0-113043/tuxedo,tuxedo 7.0.0-113043.43tux1 all
-linux-tuxedo-7.0-26.04-headers-7.0.0-114044/tuxedo,tuxedo 7.0.0-114044.44tux1 all
+linux-tuxedo-7.0-26.04-headers-7.0.0-114044/tuxedo,tuxedo,now 7.0.0-114044.44tux1 all [installed,automatic]
 linux-tuxedo-7.0-26.04-tools-7.0.0-104022/tuxedo 7.0.0-104022.22tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-105027/tuxedo 7.0.0-105027.27tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-107027/tuxedo 7.0.0-107027.27tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-108029/tuxedo 7.0.0-108029.29tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-110030/tuxedo 7.0.0-110030.30tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-111030/tuxedo 7.0.0-111030.30tux1 amd64
-linux-tuxedo-7.0-26.04-tools-7.0.0-111034/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,automatic]
+linux-tuxedo-7.0-26.04-tools-7.0.0-111034/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,auto-removable]
 linux-tuxedo-7.0-26.04-tools-7.0.0-113038/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-tuxedo-7.0-26.04-tools-7.0.0-113043/tuxedo 7.0.0-113043.43tux1 amd64
-linux-tuxedo-7.0-26.04-tools-7.0.0-114044/tuxedo 7.0.0-114044.44tux1 amd64
+linux-tuxedo-7.0-26.04-tools-7.0.0-114044/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
 linux-tuxedo/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed]
 linux-virtual-7.0/resolute-updates 7.0.0-48.48 amd64
 linux-virtual-hwe-24.04-edge/resolute-updates 7.0.0-48.48 amd64
@@ -62191,8 +62191,8 @@ mesa-common-dev/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64
 mesa-common-dev/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386
 mesa-drm-shim/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64
 mesa-drm-shim/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386
-mesa-libgallium/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64 [upgradable from: 26.0.8-1ubuntu0.3]
-mesa-libgallium/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386 [upgradable from: 26.0.8-1ubuntu0.3]
+mesa-libgallium/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 amd64 [installed,automatic]
+mesa-libgallium/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 i386 [installed,automatic]
 mesa-opencl-icd/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64
 mesa-utils-bin/resolute,now 9.0.0-2build1 amd64 [installed,automatic]
 mesa-utils/resolute,now 9.0.0-2build1 amd64 [installed,automatic]
@@ -62200,8 +62200,8 @@ mesa-va-drivers/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64
 mesa-va-drivers/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386
 mesa-vdpau-drivers/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64
 mesa-vdpau-drivers/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386
-mesa-vulkan-drivers/resolute-updates 26.2.4-1ubuntu1~26.04.1 amd64 [upgradable from: 26.0.8-1ubuntu0.3]
-mesa-vulkan-drivers/resolute-updates 26.2.4-1ubuntu1~26.04.1 i386 [upgradable from: 26.0.8-1ubuntu0.3]
+mesa-vulkan-drivers/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 amd64 [installed,automatic]
+mesa-vulkan-drivers/resolute-updates,now 26.2.4-1ubuntu1~26.04.1 i386 [installed,automatic]
 mesaflash/resolute 3.4.9+git20250302-1 amd64
 mescc-tools/resolute 1.5.2-1ubuntu2 amd64
 meshio-tools/resolute,resolute 7.0.0-really-5.3.5-6 all
