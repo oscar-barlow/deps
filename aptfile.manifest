@@ -37277,7 +37277,7 @@ libllvm19/resolute 1:19.1.7-20ubuntu4 i386
 libllvm20/resolute 1:20.1.8-2ubuntu8 amd64
 libllvm20/resolute 1:20.1.8-2ubuntu8 i386
 libllvm21/resolute,now 1:21.1.8-6ubuntu1 amd64 [installed,automatic]
-libllvm21/resolute,now 1:21.1.8-6ubuntu1 i386 [installed,auto-removable]
+libllvm21/resolute 1:21.1.8-6ubuntu1 i386
 libllvm22/resolute,resolute-updates,now 1:22.1.2-1ubuntu1 amd64 [installed,automatic]
 libllvm22/resolute,resolute-updates,now 1:22.1.2-1ubuntu1 i386 [installed,automatic]
 libllvmlibc-18-dev/resolute 1:18.1.8-20ubuntu8 amd64
@@ -54376,7 +54376,7 @@ linux-headers-7.0.0-107027-tuxedo/tuxedo 7.0.0-107027.27tux1 amd64
 linux-headers-7.0.0-108029-tuxedo/tuxedo 7.0.0-108029.29tux1 amd64
 linux-headers-7.0.0-110030-tuxedo/tuxedo 7.0.0-110030.30tux1 amd64
 linux-headers-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
-linux-headers-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,auto-removable]
+linux-headers-7.0.0-111034-tuxedo/tuxedo 7.0.0-111034.34tux1 amd64
 linux-headers-7.0.0-113038-tuxedo/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-headers-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
 linux-headers-7.0.0-114044-tuxedo/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
@@ -54619,7 +54619,7 @@ linux-image-7.0.0-107027-tuxedo/tuxedo 7.0.0-107027.27tux1 amd64
 linux-image-7.0.0-108029-tuxedo/tuxedo 7.0.0-108029.29tux1 amd64
 linux-image-7.0.0-110030-tuxedo/tuxedo 7.0.0-110030.30tux1 amd64
 linux-image-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
-linux-image-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,auto-removable]
+linux-image-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [residual-config]
 linux-image-7.0.0-113038-tuxedo/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-image-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
 linux-image-7.0.0-114044-tuxedo/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
@@ -56102,7 +56102,7 @@ linux-modules-7.0.0-107027-tuxedo/tuxedo 7.0.0-107027.27tux1 amd64
 linux-modules-7.0.0-108029-tuxedo/tuxedo 7.0.0-108029.29tux1 amd64
 linux-modules-7.0.0-110030-tuxedo/tuxedo 7.0.0-110030.30tux1 amd64
 linux-modules-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
-linux-modules-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,auto-removable]
+linux-modules-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [residual-config]
 linux-modules-7.0.0-113038-tuxedo/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-modules-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
 linux-modules-7.0.0-114044-tuxedo/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
@@ -60489,7 +60489,7 @@ linux-tools-7.0.0-107027-tuxedo/tuxedo 7.0.0-107027.27tux1 amd64
 linux-tools-7.0.0-108029-tuxedo/tuxedo 7.0.0-108029.29tux1 amd64
 linux-tools-7.0.0-110030-tuxedo/tuxedo 7.0.0-110030.30tux1 amd64
 linux-tools-7.0.0-111030-tuxedo/tuxedo 7.0.0-111030.30tux1 amd64
-linux-tools-7.0.0-111034-tuxedo/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,auto-removable]
+linux-tools-7.0.0-111034-tuxedo/tuxedo 7.0.0-111034.34tux1 amd64
 linux-tools-7.0.0-113038-tuxedo/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-tools-7.0.0-113043-tuxedo/tuxedo 7.0.0-113043.43tux1 amd64
 linux-tools-7.0.0-114044-tuxedo/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
@@ -60613,7 +60613,7 @@ linux-tuxedo-7.0-26.04-headers-7.0.0-107027/tuxedo,tuxedo 7.0.0-107027.27tux1 al
 linux-tuxedo-7.0-26.04-headers-7.0.0-108029/tuxedo,tuxedo 7.0.0-108029.29tux1 all
 linux-tuxedo-7.0-26.04-headers-7.0.0-110030/tuxedo,tuxedo 7.0.0-110030.30tux1 all
 linux-tuxedo-7.0-26.04-headers-7.0.0-111030/tuxedo,tuxedo 7.0.0-111030.30tux1 all
-linux-tuxedo-7.0-26.04-headers-7.0.0-111034/tuxedo,tuxedo,now 7.0.0-111034.34tux1 all [installed,auto-removable]
+linux-tuxedo-7.0-26.04-headers-7.0.0-111034/tuxedo,tuxedo 7.0.0-111034.34tux1 all
 linux-tuxedo-7.0-26.04-headers-7.0.0-113038/tuxedo,tuxedo,now 7.0.0-113038.38tux1 all [installed,automatic]
 linux-tuxedo-7.0-26.04-headers-7.0.0-113043/tuxedo,tuxedo 7.0.0-113043.43tux1 all
 linux-tuxedo-7.0-26.04-headers-7.0.0-114044/tuxedo,tuxedo,now 7.0.0-114044.44tux1 all [installed,automatic]
@@ -60623,7 +60623,7 @@ linux-tuxedo-7.0-26.04-tools-7.0.0-107027/tuxedo 7.0.0-107027.27tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-108029/tuxedo 7.0.0-108029.29tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-110030/tuxedo 7.0.0-110030.30tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-111030/tuxedo 7.0.0-111030.30tux1 amd64
-linux-tuxedo-7.0-26.04-tools-7.0.0-111034/tuxedo,now 7.0.0-111034.34tux1 amd64 [installed,auto-removable]
+linux-tuxedo-7.0-26.04-tools-7.0.0-111034/tuxedo 7.0.0-111034.34tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-113038/tuxedo,now 7.0.0-113038.38tux1 amd64 [installed,automatic]
 linux-tuxedo-7.0-26.04-tools-7.0.0-113043/tuxedo 7.0.0-113043.43tux1 amd64
 linux-tuxedo-7.0-26.04-tools-7.0.0-114044/tuxedo,now 7.0.0-114044.44tux1 amd64 [installed,automatic]
