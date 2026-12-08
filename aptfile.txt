@@ -43,6 +43,7 @@ openssh-server
 tailscale
 pipewire-pulse
 gnome-shell-extension-manager
+tuxedo-control-center
 
 # Meetily Community Edition build dependencies
 cmake

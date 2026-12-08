@@ -1,6 +1,6 @@
 calibre	com.calibre_ebook.calibre	9.18.0	stable	system
-Discord	com.discordapp.Discord	1.0.172	stable	system
-Postman	com.getpostman.Postman	12.39.6	stable	system
+Discord	com.discordapp.Discord	1.0.173	stable	system
+Postman	com.getpostman.Postman	12.40.0	stable	system
 Foliate	com.github.johnfactotum.Foliate	3.3.0	stable	system
 MakeMKV	com.makemkv.MakeMKV	2.0.0	stable	system
 ZapZap	com.rtosta.zapzap	7.5.1	stable	system
@@ -20,11 +20,9 @@ Mesa	org.freedesktop.Platform.GL.default	26.2.7	25.08	system
 Mesa (Extra)	org.freedesktop.Platform.GL.default	26.2.7	25.08-extra	system
 Mesa	org.freedesktop.Platform.GL.default	26.2.8	26.08	system
 Mesa (Extra)	org.freedesktop.Platform.GL.default	26.2.8	26.08-extra	system
-nvidia-580-178-04	org.freedesktop.Platform.GL.nvidia-580-178-04		1.4	system
 nvidia-620-70-06	org.freedesktop.Platform.GL.nvidia-620-70-06		1.4	system
 Mesa	org.freedesktop.Platform.GL32.default	26.2.7	25.08	system
 Mesa (Extra)	org.freedesktop.Platform.GL32.default	26.2.7	25.08-extra	system
-nvidia-580-178-04	org.freedesktop.Platform.GL32.nvidia-580-178-04		1.4	system
 nvidia-620-70-06	org.freedesktop.Platform.GL32.nvidia-620-70-06		1.4	system
 Intel VAAPI driver	org.freedesktop.Platform.VAAPI.Intel		25.08	system
 Intel VAAPI driver	org.freedesktop.Platform.VAAPI.Intel		26.08	system
